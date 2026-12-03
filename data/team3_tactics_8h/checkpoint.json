@@ -1,0 +1,4612 @@
+{
+  "config": {
+    "hours": 8.0,
+    "seed": 462381,
+    "smoke": false,
+    "self_play": true
+  },
+  "round": 1145,
+  "seconds": 27916.25,
+  "screened": 36330,
+  "archive": [
+    [
+      [
+        "screen",
+        6,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 1684,
+        "wins": 1289,
+        "draws": 91,
+        "losses": 304,
+        "points": 3958,
+        "gf": 14532,
+        "ga": 8592,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -4,
+        "delta_gd": -42
+      }
+    ],
+    [
+      [
+        "mark",
+        12,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 724,
+        "wins": 338,
+        "draws": 50,
+        "losses": 336,
+        "points": 1064,
+        "gf": 4983,
+        "ga": 4704,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -593,
+        "delta_gd": -2262
+      }
+    ],
+    [
+      [
+        "contain",
+        12,
+        3,
+        2,
+        2
+      ],
+      {
+        "games": 1356,
+        "wins": 713,
+        "draws": 111,
+        "losses": 532,
+        "points": 2250,
+        "gf": 9401,
+        "ga": 7795,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -938,
+        "delta_gd": -3075
+      }
+    ],
+    [
+      [
+        "trap",
+        9,
+        2,
+        0,
+        4
+      ],
+      {
+        "games": 908,
+        "wins": 714,
+        "draws": 51,
+        "losses": 143,
+        "points": 2193,
+        "gf": 7944,
+        "ga": 4490,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 5,
+        "delta_gd": 1
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 920,
+        "wins": 704,
+        "draws": 49,
+        "losses": 167,
+        "points": 2161,
+        "gf": 7777,
+        "ga": 4688,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 19,
+        "delta_gd": -67
+      }
+    ],
+    [
+      [
+        "rest",
+        9,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 2992,
+        "wins": 2140,
+        "draws": 171,
+        "losses": 681,
+        "points": 6591,
+        "gf": 23738,
+        "ga": 15816,
+        "strikes": 2,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -462,
+        "delta_gd": -2867
+      }
+    ],
+    [
+      [
+        "mark",
+        9,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 1080,
+        "wins": 815,
+        "draws": 59,
+        "losses": 206,
+        "points": 2504,
+        "gf": 8945,
+        "ga": 5136,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -59,
+        "delta_gd": -127
+      }
+    ],
+    [
+      [
+        "contain",
+        6,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 2052,
+        "wins": 1538,
+        "draws": 129,
+        "losses": 385,
+        "points": 4743,
+        "gf": 17333,
+        "ga": 10247,
+        "strikes": 63,
+        "forfeits": 4,
+        "rival_forfeits": 1,
+        "delta_points": 35,
+        "delta_gd": 254
+      }
+    ],
+    [
+      [
+        "trap",
+        12,
+        2,
+        0,
+        3
+      ],
+      {
+        "games": 708,
+        "wins": 546,
+        "draws": 35,
+        "losses": 127,
+        "points": 1673,
+        "gf": 6129,
+        "ga": 3604,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -17,
+        "delta_gd": -10
+      }
+    ],
+    [
+      [
+        "mark",
+        12,
+        3,
+        4,
+        2
+      ],
+      {
+        "games": 852,
+        "wins": 453,
+        "draws": 66,
+        "losses": 333,
+        "points": 1425,
+        "gf": 5935,
+        "ga": 5086,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -578,
+        "delta_gd": -2261
+      }
+    ],
+    [
+      [
+        "contain",
+        12,
+        3,
+        4,
+        2
+      ],
+      {
+        "games": 1008,
+        "wins": 509,
+        "draws": 77,
+        "losses": 422,
+        "points": 1604,
+        "gf": 6846,
+        "ga": 5958,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -745,
+        "delta_gd": -2608
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        5,
+        4,
+        3
+      ],
+      {
+        "games": 608,
+        "wins": 434,
+        "draws": 39,
+        "losses": 135,
+        "points": 1341,
+        "gf": 4694,
+        "ga": 2864,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -90,
+        "delta_gd": -299
+      }
+    ],
+    [
+      [
+        "rest",
+        6,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 10372,
+        "wins": 7630,
+        "draws": 632,
+        "losses": 2110,
+        "points": 23522,
+        "gf": 86522,
+        "ga": 53454,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -597,
+        "delta_gd": -2620
+      }
+    ],
+    [
+      [
+        "contain",
+        6,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 1224,
+        "wins": 918,
+        "draws": 64,
+        "losses": 242,
+        "points": 2818,
+        "gf": 10408,
+        "ga": 6177,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -41,
+        "delta_gd": -88
+      }
+    ],
+    [
+      [
+        "contain",
+        12,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 864,
+        "wins": 507,
+        "draws": 58,
+        "losses": 299,
+        "points": 1579,
+        "gf": 6046,
+        "ga": 4749,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -436,
+        "delta_gd": -1687
+      }
+    ],
+    [
+      [
+        "mark",
+        9,
+        3,
+        4,
+        2
+      ],
+      {
+        "games": 792,
+        "wins": 520,
+        "draws": 52,
+        "losses": 220,
+        "points": 1612,
+        "gf": 6169,
+        "ga": 4295,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -229,
+        "delta_gd": -812
+      }
+    ],
+    [
+      [
+        "trap",
+        9,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 452,
+        "wins": 339,
+        "draws": 24,
+        "losses": 89,
+        "points": 1041,
+        "gf": 3866,
+        "ga": 2326,
+        "strikes": 2,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -10,
+        "delta_gd": -54
+      }
+    ],
+    [
+      [
+        "contain",
+        12,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 716,
+        "wins": 363,
+        "draws": 60,
+        "losses": 293,
+        "points": 1149,
+        "gf": 4834,
+        "ga": 4369,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -530,
+        "delta_gd": -2141
+      }
+    ],
+    [
+      [
+        "trap",
+        9,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 2324,
+        "wins": 1778,
+        "draws": 144,
+        "losses": 402,
+        "points": 5478,
+        "gf": 20075,
+        "ga": 11561,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 27,
+        "delta_gd": 123
+      }
+    ],
+    [
+      [
+        "screen",
+        9,
+        3,
+        2,
+        2
+      ],
+      {
+        "games": 964,
+        "wins": 652,
+        "draws": 61,
+        "losses": 251,
+        "points": 2017,
+        "gf": 7630,
+        "ga": 5260,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -228,
+        "delta_gd": -1015
+      }
+    ],
+    [
+      [
+        "mark",
+        6,
+        5,
+        0,
+        2
+      ],
+      {
+        "games": 9528,
+        "wins": 7293,
+        "draws": 536,
+        "losses": 1699,
+        "points": 22415,
+        "gf": 81687,
+        "ga": 47744,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 227,
+        "delta_gd": 1130
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        5,
+        0,
+        3
+      ],
+      {
+        "games": 392,
+        "wins": 292,
+        "draws": 25,
+        "losses": 75,
+        "points": 901,
+        "gf": 3350,
+        "ga": 1948,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -10,
+        "delta_gd": -14
+      }
+    ],
+    [
+      [
+        "trap",
+        6,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 924,
+        "wins": 723,
+        "draws": 62,
+        "losses": 139,
+        "points": 2231,
+        "gf": 8043,
+        "ga": 4508,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 6,
+        "delta_gd": -83
+      }
+    ],
+    [
+      [
+        "screen",
+        12,
+        5,
+        4,
+        2
+      ],
+      {
+        "games": 928,
+        "wins": 645,
+        "draws": 62,
+        "losses": 221,
+        "points": 1997,
+        "gf": 7129,
+        "ga": 4561,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -215,
+        "delta_gd": -835
+      }
+    ],
+    [
+      [
+        "contain",
+        9,
+        5,
+        4,
+        2
+      ],
+      {
+        "games": 1072,
+        "wins": 774,
+        "draws": 59,
+        "losses": 239,
+        "points": 2381,
+        "gf": 8634,
+        "ga": 5284,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -132,
+        "delta_gd": -374
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        5,
+        0,
+        2
+      ],
+      {
+        "games": 5844,
+        "wins": 4627,
+        "draws": 304,
+        "losses": 913,
+        "points": 14185,
+        "gf": 51019,
+        "ga": 28756,
+        "strikes": 2,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 113,
+        "delta_gd": 161
+      }
+    ],
+    [
+      [
+        "mark",
+        12,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 816,
+        "wins": 436,
+        "draws": 58,
+        "losses": 322,
+        "points": 1366,
+        "gf": 5830,
+        "ga": 5107,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -545,
+        "delta_gd": -2140
+      }
+    ],
+    [
+      [
+        "mark",
+        9,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 1000,
+        "wins": 638,
+        "draws": 73,
+        "losses": 289,
+        "points": 1987,
+        "gf": 7848,
+        "ga": 5810,
+        "strikes": 3,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -357,
+        "delta_gd": -1534
+      }
+    ],
+    [
+      [
+        "trap",
+        12,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 464,
+        "wins": 359,
+        "draws": 19,
+        "losses": 86,
+        "points": 1096,
+        "gf": 4022,
+        "ga": 2302,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 5,
+        "delta_gd": 22
+      }
+    ],
+    [
+      [
+        "trap",
+        12,
+        2,
+        0,
+        4
+      ],
+      {
+        "games": 892,
+        "wins": 673,
+        "draws": 45,
+        "losses": 174,
+        "points": 2064,
+        "gf": 7655,
+        "ga": 4577,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 13,
+        "delta_gd": -64
+      }
+    ],
+    [
+      [
+        "mark",
+        6,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 1708,
+        "wins": 1267,
+        "draws": 97,
+        "losses": 344,
+        "points": 3898,
+        "gf": 14407,
+        "ga": 8852,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -63,
+        "delta_gd": -251
+      }
+    ],
+    [
+      [
+        "contain",
+        6,
+        3,
+        2,
+        2
+      ],
+      {
+        "games": 2456,
+        "wins": 1856,
+        "draws": 146,
+        "losses": 454,
+        "points": 5714,
+        "gf": 20865,
+        "ga": 12498,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -49,
+        "delta_gd": -189
+      }
+    ],
+    [
+      [
+        "contain",
+        9,
+        3,
+        2,
+        2
+      ],
+      {
+        "games": 920,
+        "wins": 600,
+        "draws": 51,
+        "losses": 269,
+        "points": 1851,
+        "gf": 7133,
+        "ga": 5081,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -335,
+        "delta_gd": -1418
+      }
+    ],
+    [
+      [
+        "screen",
+        9,
+        5,
+        0,
+        2
+      ],
+      {
+        "games": 1184,
+        "wins": 879,
+        "draws": 68,
+        "losses": 237,
+        "points": 2705,
+        "gf": 9849,
+        "ga": 5961,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -23,
+        "delta_gd": -247
+      }
+    ],
+    [
+      [
+        "mark",
+        6,
+        3,
+        4,
+        2
+      ],
+      {
+        "games": 1260,
+        "wins": 951,
+        "draws": 75,
+        "losses": 234,
+        "points": 2928,
+        "gf": 10620,
+        "ga": 6350,
+        "strikes": 100,
+        "forfeits": 8,
+        "rival_forfeits": 0,
+        "delta_points": -8,
+        "delta_gd": -8
+      }
+    ],
+    [
+      [
+        "contain",
+        12,
+        5,
+        0,
+        2
+      ],
+      {
+        "games": 1244,
+        "wins": 881,
+        "draws": 90,
+        "losses": 273,
+        "points": 2733,
+        "gf": 9346,
+        "ga": 5719,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -159,
+        "delta_gd": -901
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        5,
+        4,
+        2
+      ],
+      {
+        "games": 12752,
+        "wins": 9810,
+        "draws": 714,
+        "losses": 2228,
+        "points": 30144,
+        "gf": 109192,
+        "ga": 63636,
+        "strikes": 2,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 257,
+        "delta_gd": 651
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        3,
+        4,
+        2
+      ],
+      {
+        "games": 240,
+        "wins": 124,
+        "draws": 21,
+        "losses": 95,
+        "points": 393,
+        "gf": 1650,
+        "ga": 1406,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -165,
+        "delta_gd": -547
+      }
+    ],
+    [
+      [
+        "mark",
+        12,
+        5,
+        0,
+        2
+      ],
+      {
+        "games": 1352,
+        "wins": 987,
+        "draws": 83,
+        "losses": 282,
+        "points": 3044,
+        "gf": 10705,
+        "ga": 6583,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -134,
+        "delta_gd": -706
+      }
+    ],
+    [
+      [
+        "screen",
+        6,
+        3,
+        2,
+        2
+      ],
+      {
+        "games": 9072,
+        "wins": 6923,
+        "draws": 512,
+        "losses": 1637,
+        "points": 21281,
+        "gf": 77130,
+        "ga": 46117,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 130,
+        "delta_gd": -358
+      }
+    ],
+    [
+      [
+        "mark",
+        12,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 1056,
+        "wins": 525,
+        "draws": 78,
+        "losses": 453,
+        "points": 1653,
+        "gf": 7348,
+        "ga": 6787,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -811,
+        "delta_gd": -3124
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        3,
+        4,
+        3
+      ],
+      {
+        "games": 208,
+        "wins": 120,
+        "draws": 12,
+        "losses": 76,
+        "points": 372,
+        "gf": 1491,
+        "ga": 1197,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -118,
+        "delta_gd": -497
+      }
+    ],
+    [
+      [
+        "rest",
+        12,
+        2,
+        0,
+        3
+      ],
+      {
+        "games": 1788,
+        "wins": 1168,
+        "draws": 115,
+        "losses": 505,
+        "points": 3619,
+        "gf": 12994,
+        "ga": 9601,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -518,
+        "delta_gd": -2748
+      }
+    ],
+    [
+      [
+        "screen",
+        12,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 584,
+        "wins": 296,
+        "draws": 46,
+        "losses": 242,
+        "points": 934,
+        "gf": 4186,
+        "ga": 3756,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -492,
+        "delta_gd": -1783
+      }
+    ],
+    [
+      [
+        "mark",
+        12,
+        3,
+        2,
+        2
+      ],
+      {
+        "games": 880,
+        "wins": 510,
+        "draws": 62,
+        "losses": 308,
+        "points": 1592,
+        "gf": 6370,
+        "ga": 5099,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -517,
+        "delta_gd": -1968
+      }
+    ],
+    [
+      [
+        "contain",
+        12,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 716,
+        "wins": 366,
+        "draws": 48,
+        "losses": 302,
+        "points": 1146,
+        "gf": 4913,
+        "ga": 4425,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -539,
+        "delta_gd": -2066
+      }
+    ],
+    [
+      [
+        "mark",
+        6,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 1148,
+        "wins": 908,
+        "draws": 37,
+        "losses": 203,
+        "points": 2761,
+        "gf": 9846,
+        "ga": 5581,
+        "strikes": 66,
+        "forfeits": 4,
+        "rival_forfeits": 0,
+        "delta_points": 119,
+        "delta_gd": 202
+      }
+    ],
+    [
+      [
+        "mark",
+        9,
+        3,
+        2,
+        2
+      ],
+      {
+        "games": 816,
+        "wins": 561,
+        "draws": 49,
+        "losses": 206,
+        "points": 1732,
+        "gf": 6459,
+        "ga": 4451,
+        "strikes": 2,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -179,
+        "delta_gd": -912
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        2,
+        2,
+        4
+      ],
+      {
+        "games": 116,
+        "wins": 57,
+        "draws": 7,
+        "losses": 52,
+        "points": 178,
+        "gf": 800,
+        "ga": 709,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -93,
+        "delta_gd": -318
+      }
+    ],
+    [
+      [
+        "trap",
+        6,
+        2,
+        4,
+        3
+      ],
+      {
+        "games": 528,
+        "wins": 405,
+        "draws": 26,
+        "losses": 97,
+        "points": 1241,
+        "gf": 4503,
+        "ga": 2617,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -14,
+        "delta_gd": 42
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        2,
+        0,
+        4
+      ],
+      {
+        "games": 268,
+        "wins": 183,
+        "draws": 15,
+        "losses": 70,
+        "points": 564,
+        "gf": 2182,
+        "ga": 1477,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -71,
+        "delta_gd": -263
+      }
+    ],
+    [
+      [
+        "rest",
+        6,
+        2,
+        0,
+        4
+      ],
+      {
+        "games": 2932,
+        "wins": 2167,
+        "draws": 180,
+        "losses": 585,
+        "points": 6681,
+        "gf": 24385,
+        "ga": 15028,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -185,
+        "delta_gd": -902
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        3,
+        2,
+        2
+      ],
+      {
+        "games": 476,
+        "wins": 361,
+        "draws": 18,
+        "losses": 97,
+        "points": 1101,
+        "gf": 4088,
+        "ga": 2503,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 5,
+        "delta_gd": -93
+      }
+    ],
+    [
+      [
+        "trap",
+        12,
+        2,
+        2,
+        4
+      ],
+      {
+        "games": 676,
+        "wins": 522,
+        "draws": 37,
+        "losses": 117,
+        "points": 1603,
+        "gf": 5934,
+        "ga": 3367,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -8,
+        "delta_gd": 35
+      }
+    ],
+    [
+      [
+        "screen",
+        6,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 2844,
+        "wins": 2134,
+        "draws": 179,
+        "losses": 531,
+        "points": 6581,
+        "gf": 24153,
+        "ga": 14396,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 8,
+        "delta_gd": 14
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        2,
+        2,
+        4
+      ],
+      {
+        "games": 200,
+        "wins": 139,
+        "draws": 18,
+        "losses": 43,
+        "points": 435,
+        "gf": 1620,
+        "ga": 1112,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -33,
+        "delta_gd": -232
+      }
+    ],
+    [
+      [
+        "screen",
+        12,
+        3,
+        2,
+        2
+      ],
+      {
+        "games": 1172,
+        "wins": 656,
+        "draws": 80,
+        "losses": 436,
+        "points": 2048,
+        "gf": 8484,
+        "ga": 6928,
+        "strikes": 3,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -705,
+        "delta_gd": -2647
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        5,
+        0,
+        4
+      ],
+      {
+        "games": 248,
+        "wins": 187,
+        "draws": 16,
+        "losses": 45,
+        "points": 577,
+        "gf": 2162,
+        "ga": 1281,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -3,
+        "delta_gd": -78
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        5,
+        4,
+        4
+      ],
+      {
+        "games": 472,
+        "wins": 331,
+        "draws": 29,
+        "losses": 112,
+        "points": 1022,
+        "gf": 3676,
+        "ga": 2281,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -115,
+        "delta_gd": -339
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        5,
+        0,
+        4
+      ],
+      {
+        "games": 416,
+        "wins": 316,
+        "draws": 29,
+        "losses": 71,
+        "points": 977,
+        "gf": 3533,
+        "ga": 1959,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -48,
+        "delta_gd": 15
+      }
+    ],
+    [
+      [
+        "mark",
+        12,
+        5,
+        4,
+        2
+      ],
+      {
+        "games": 1368,
+        "wins": 963,
+        "draws": 92,
+        "losses": 313,
+        "points": 2981,
+        "gf": 10546,
+        "ga": 6546,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -213,
+        "delta_gd": -664
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 608,
+        "wins": 427,
+        "draws": 47,
+        "losses": 134,
+        "points": 1328,
+        "gf": 4706,
+        "ga": 2884,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -57,
+        "delta_gd": -186
+      }
+    ],
+    [
+      [
+        "rest",
+        12,
+        2,
+        0,
+        4
+      ],
+      {
+        "games": 2272,
+        "wins": 1473,
+        "draws": 160,
+        "losses": 639,
+        "points": 4579,
+        "gf": 16366,
+        "ga": 11972,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -712,
+        "delta_gd": -3623
+      }
+    ],
+    [
+      [
+        "screen",
+        6,
+        5,
+        0,
+        2
+      ],
+      {
+        "games": 2216,
+        "wins": 1684,
+        "draws": 139,
+        "losses": 393,
+        "points": 5191,
+        "gf": 19028,
+        "ga": 11265,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 20,
+        "delta_gd": -59
+      }
+    ],
+    [
+      [
+        "trap",
+        12,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 548,
+        "wins": 437,
+        "draws": 23,
+        "losses": 88,
+        "points": 1334,
+        "gf": 4712,
+        "ga": 2676,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -1,
+        "delta_gd": -36
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        3,
+        0,
+        4
+      ],
+      {
+        "games": 364,
+        "wins": 216,
+        "draws": 34,
+        "losses": 114,
+        "points": 682,
+        "gf": 2592,
+        "ga": 2059,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -149,
+        "delta_gd": -626
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        3,
+        2,
+        3
+      ],
+      {
+        "games": 204,
+        "wins": 118,
+        "draws": 15,
+        "losses": 71,
+        "points": 369,
+        "gf": 1486,
+        "ga": 1181,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -112,
+        "delta_gd": -411
+      }
+    ],
+    [
+      [
+        "screen",
+        12,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 1048,
+        "wins": 581,
+        "draws": 73,
+        "losses": 394,
+        "points": 1816,
+        "gf": 7541,
+        "ga": 6211,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -659,
+        "delta_gd": -2387
+      }
+    ],
+    [
+      [
+        "contain",
+        9,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 756,
+        "wins": 485,
+        "draws": 49,
+        "losses": 222,
+        "points": 1504,
+        "gf": 5845,
+        "ga": 4315,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -264,
+        "delta_gd": -1199
+      }
+    ],
+    [
+      [
+        "trap",
+        9,
+        2,
+        4,
+        4
+      ],
+      {
+        "games": 2328,
+        "wins": 1797,
+        "draws": 123,
+        "losses": 408,
+        "points": 5514,
+        "gf": 20138,
+        "ga": 11599,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 40,
+        "delta_gd": 170
+      }
+    ],
+    [
+      [
+        "trap",
+        6,
+        2,
+        0,
+        3
+      ],
+      {
+        "games": 616,
+        "wins": 457,
+        "draws": 33,
+        "losses": 126,
+        "points": 1404,
+        "gf": 5284,
+        "ga": 3143,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 6,
+        "delta_gd": -4
+      }
+    ],
+    [
+      [
+        "screen",
+        12,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 624,
+        "wins": 328,
+        "draws": 45,
+        "losses": 251,
+        "points": 1029,
+        "gf": 4457,
+        "ga": 3932,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -430,
+        "delta_gd": -1694
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        3,
+        4,
+        2
+      ],
+      {
+        "games": 500,
+        "wins": 389,
+        "draws": 24,
+        "losses": 87,
+        "points": 1191,
+        "gf": 4276,
+        "ga": 2522,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -10,
+        "delta_gd": -56
+      }
+    ],
+    [
+      [
+        "rest",
+        12,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 2148,
+        "wins": 1426,
+        "draws": 153,
+        "losses": 569,
+        "points": 4431,
+        "gf": 15945,
+        "ga": 11422,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -616,
+        "delta_gd": -3042
+      }
+    ],
+    [
+      [
+        "trap",
+        9,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 340,
+        "wins": 257,
+        "draws": 25,
+        "losses": 58,
+        "points": 796,
+        "gf": 2869,
+        "ga": 1714,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -6,
+        "delta_gd": -3
+      }
+    ],
+    [
+      [
+        "mark",
+        6,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 2680,
+        "wins": 2039,
+        "draws": 154,
+        "losses": 487,
+        "points": 6271,
+        "gf": 22823,
+        "ga": 13523,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 4,
+        "delta_gd": -60
+      }
+    ],
+    [
+      [
+        "screen",
+        12,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 1140,
+        "wins": 791,
+        "draws": 85,
+        "losses": 264,
+        "points": 2458,
+        "gf": 8809,
+        "ga": 5636,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -246,
+        "delta_gd": -1043
+      }
+    ],
+    [
+      [
+        "rest",
+        6,
+        2,
+        0,
+        3
+      ],
+      {
+        "games": 6276,
+        "wins": 4711,
+        "draws": 367,
+        "losses": 1198,
+        "points": 14500,
+        "gf": 53104,
+        "ga": 32035,
+        "strikes": 2,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -232,
+        "delta_gd": -1449
+      }
+    ],
+    [
+      [
+        "trap",
+        6,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 692,
+        "wins": 548,
+        "draws": 28,
+        "losses": 116,
+        "points": 1672,
+        "gf": 6022,
+        "ga": 3363,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -8,
+        "delta_gd": 44
+      }
+    ],
+    [
+      [
+        "mark",
+        9,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 900,
+        "wins": 607,
+        "draws": 50,
+        "losses": 243,
+        "points": 1871,
+        "gf": 7316,
+        "ga": 5104,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -254,
+        "delta_gd": -1056
+      }
+    ],
+    [
+      [
+        "contain",
+        12,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 1088,
+        "wins": 701,
+        "draws": 81,
+        "losses": 306,
+        "points": 2184,
+        "gf": 8061,
+        "ga": 5288,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -379,
+        "delta_gd": -1155
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 260,
+        "wins": 152,
+        "draws": 22,
+        "losses": 86,
+        "points": 478,
+        "gf": 1877,
+        "ga": 1429,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -130,
+        "delta_gd": -494
+      }
+    ],
+    [
+      [
+        "contain",
+        6,
+        3,
+        4,
+        2
+      ],
+      {
+        "games": 1796,
+        "wins": 1348,
+        "draws": 104,
+        "losses": 344,
+        "points": 4148,
+        "gf": 15182,
+        "ga": 9236,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -61,
+        "delta_gd": -412
+      }
+    ],
+    [
+      [
+        "mark",
+        12,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 708,
+        "wins": 400,
+        "draws": 66,
+        "losses": 242,
+        "points": 1266,
+        "gf": 5082,
+        "ga": 4048,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -411,
+        "delta_gd": -1447
+      }
+    ],
+    [
+      [
+        "mark",
+        6,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 968,
+        "wins": 738,
+        "draws": 40,
+        "losses": 190,
+        "points": 2254,
+        "gf": 8096,
+        "ga": 4896,
+        "strikes": 75,
+        "forfeits": 6,
+        "rival_forfeits": 0,
+        "delta_points": 22,
+        "delta_gd": -2
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 496,
+        "wins": 372,
+        "draws": 28,
+        "losses": 96,
+        "points": 1144,
+        "gf": 4245,
+        "ga": 2595,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 3,
+        "delta_gd": -71
+      }
+    ],
+    [
+      [
+        "screen",
+        9,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 648,
+        "wins": 401,
+        "draws": 43,
+        "losses": 204,
+        "points": 1246,
+        "gf": 4993,
+        "ga": 3850,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -309,
+        "delta_gd": -1293
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        3,
+        0,
+        3
+      ],
+      {
+        "games": 296,
+        "wins": 175,
+        "draws": 23,
+        "losses": 98,
+        "points": 548,
+        "gf": 2150,
+        "ga": 1644,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -152,
+        "delta_gd": -532
+      }
+    ],
+    [
+      [
+        "screen",
+        12,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 568,
+        "wins": 273,
+        "draws": 38,
+        "losses": 257,
+        "points": 857,
+        "gf": 3905,
+        "ga": 3670,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -467,
+        "delta_gd": -1780
+      }
+    ],
+    [
+      [
+        "contain",
+        12,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 556,
+        "wins": 269,
+        "draws": 39,
+        "losses": 248,
+        "points": 846,
+        "gf": 3843,
+        "ga": 3569,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -450,
+        "delta_gd": -1690
+      }
+    ],
+    [
+      [
+        "screen",
+        12,
+        3,
+        4,
+        2
+      ],
+      {
+        "games": 880,
+        "wins": 466,
+        "draws": 58,
+        "losses": 356,
+        "points": 1456,
+        "gf": 6205,
+        "ga": 5329,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -622,
+        "delta_gd": -2338
+      }
+    ],
+    [
+      [
+        "mark",
+        12,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 732,
+        "wins": 510,
+        "draws": 57,
+        "losses": 165,
+        "points": 1587,
+        "gf": 5684,
+        "ga": 3492,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -121,
+        "delta_gd": -308
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        5,
+        4,
+        2
+      ],
+      {
+        "games": 548,
+        "wins": 376,
+        "draws": 32,
+        "losses": 140,
+        "points": 1160,
+        "gf": 4196,
+        "ga": 2663,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -126,
+        "delta_gd": -306
+      }
+    ],
+    [
+      [
+        "mark",
+        9,
+        5,
+        0,
+        2
+      ],
+      {
+        "games": 1428,
+        "wins": 1067,
+        "draws": 90,
+        "losses": 271,
+        "points": 3291,
+        "gf": 11905,
+        "ga": 6928,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -27,
+        "delta_gd": 1
+      }
+    ],
+    [
+      [
+        "trap",
+        6,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 712,
+        "wins": 542,
+        "draws": 40,
+        "losses": 130,
+        "points": 1666,
+        "gf": 6072,
+        "ga": 3623,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -24,
+        "delta_gd": -89
+      }
+    ],
+    [
+      [
+        "mark",
+        9,
+        5,
+        4,
+        2
+      ],
+      {
+        "games": 1380,
+        "wins": 1025,
+        "draws": 83,
+        "losses": 272,
+        "points": 3158,
+        "gf": 11383,
+        "ga": 6602,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -100,
+        "delta_gd": -172
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        5,
+        0,
+        3
+      ],
+      {
+        "games": 676,
+        "wins": 492,
+        "draws": 43,
+        "losses": 141,
+        "points": 1519,
+        "gf": 5265,
+        "ga": 3347,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -38,
+        "delta_gd": -395
+      }
+    ],
+    [
+      [
+        "rest",
+        9,
+        2,
+        0,
+        4
+      ],
+      {
+        "games": 3048,
+        "wins": 2110,
+        "draws": 205,
+        "losses": 733,
+        "points": 6535,
+        "gf": 23760,
+        "ga": 16253,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -558,
+        "delta_gd": -2958
+      }
+    ],
+    [
+      [
+        "screen",
+        6,
+        5,
+        4,
+        2
+      ],
+      {
+        "games": 1312,
+        "wins": 971,
+        "draws": 82,
+        "losses": 259,
+        "points": 2995,
+        "gf": 11165,
+        "ga": 6617,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -54,
+        "delta_gd": -82
+      }
+    ],
+    [
+      [
+        "contain",
+        9,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 592,
+        "wins": 380,
+        "draws": 49,
+        "losses": 163,
+        "points": 1189,
+        "gf": 4609,
+        "ga": 3341,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -166,
+        "delta_gd": -744
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 252,
+        "wins": 160,
+        "draws": 19,
+        "losses": 73,
+        "points": 499,
+        "gf": 1966,
+        "ga": 1486,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -93,
+        "delta_gd": -357
+      }
+    ],
+    [
+      [
+        "mark",
+        6,
+        5,
+        4,
+        2
+      ],
+      {
+        "games": 13476,
+        "wins": 10253,
+        "draws": 786,
+        "losses": 2437,
+        "points": 31545,
+        "gf": 114780,
+        "ga": 67658,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 396,
+        "delta_gd": 1505
+      }
+    ],
+    [
+      [
+        "contain",
+        6,
+        5,
+        4,
+        2
+      ],
+      {
+        "games": 1068,
+        "wins": 817,
+        "draws": 56,
+        "losses": 195,
+        "points": 2507,
+        "gf": 9140,
+        "ga": 5251,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -36,
+        "delta_gd": -14
+      }
+    ],
+    [
+      [
+        "screen",
+        9,
+        3,
+        4,
+        2
+      ],
+      {
+        "games": 1236,
+        "wins": 854,
+        "draws": 95,
+        "losses": 287,
+        "points": 2657,
+        "gf": 9988,
+        "ga": 6637,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -279,
+        "delta_gd": -1115
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        2,
+        4,
+        4
+      ],
+      {
+        "games": 352,
+        "wins": 267,
+        "draws": 27,
+        "losses": 58,
+        "points": 828,
+        "gf": 2963,
+        "ga": 1774,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 4,
+        "delta_gd": -12
+      }
+    ],
+    [
+      [
+        "trap",
+        6,
+        2,
+        0,
+        4
+      ],
+      {
+        "games": 1168,
+        "wins": 871,
+        "draws": 79,
+        "losses": 218,
+        "points": 2692,
+        "gf": 9973,
+        "ga": 5971,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 18,
+        "delta_gd": 84
+      }
+    ],
+    [
+      [
+        "contain",
+        12,
+        5,
+        4,
+        2
+      ],
+      {
+        "games": 888,
+        "wins": 567,
+        "draws": 70,
+        "losses": 251,
+        "points": 1771,
+        "gf": 6454,
+        "ga": 4305,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -329,
+        "delta_gd": -1104
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        5,
+        2,
+        3
+      ],
+      {
+        "games": 436,
+        "wins": 318,
+        "draws": 22,
+        "losses": 96,
+        "points": 976,
+        "gf": 3412,
+        "ga": 2051,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -68,
+        "delta_gd": -210
+      }
+    ],
+    [
+      [
+        "contain",
+        9,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 628,
+        "wins": 376,
+        "draws": 45,
+        "losses": 207,
+        "points": 1173,
+        "gf": 4783,
+        "ga": 3798,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -307,
+        "delta_gd": -1271
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        5,
+        0,
+        4
+      ],
+      {
+        "games": 324,
+        "wins": 227,
+        "draws": 17,
+        "losses": 80,
+        "points": 698,
+        "gf": 2539,
+        "ga": 1580,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -57,
+        "delta_gd": -107
+      }
+    ],
+    [
+      [
+        "rest",
+        9,
+        2,
+        0,
+        3
+      ],
+      {
+        "games": 2772,
+        "wins": 1904,
+        "draws": 182,
+        "losses": 686,
+        "points": 5894,
+        "gf": 21576,
+        "ga": 14752,
+        "strikes": 94,
+        "forfeits": 8,
+        "rival_forfeits": 0,
+        "delta_points": -540,
+        "delta_gd": -2406
+      }
+    ],
+    [
+      [
+        "trap",
+        12,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 416,
+        "wins": 320,
+        "draws": 19,
+        "losses": 77,
+        "points": 979,
+        "gf": 3554,
+        "ga": 2105,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -19,
+        "delta_gd": -86
+      }
+    ],
+    [
+      [
+        "screen",
+        6,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 1540,
+        "wins": 1181,
+        "draws": 96,
+        "losses": 263,
+        "points": 3639,
+        "gf": 13373,
+        "ga": 7744,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -26,
+        "delta_gd": 17
+      }
+    ],
+    [
+      [
+        "trap",
+        9,
+        2,
+        0,
+        3
+      ],
+      {
+        "games": 3396,
+        "wins": 2573,
+        "draws": 208,
+        "losses": 615,
+        "points": 7927,
+        "gf": 28862,
+        "ga": 17227,
+        "strikes": 3,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 56,
+        "delta_gd": 36
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        3,
+        4,
+        4
+      ],
+      {
+        "games": 584,
+        "wins": 448,
+        "draws": 27,
+        "losses": 109,
+        "points": 1371,
+        "gf": 4983,
+        "ga": 3028,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -1,
+        "delta_gd": -62
+      }
+    ],
+    [
+      [
+        "trap",
+        12,
+        2,
+        4,
+        3
+      ],
+      {
+        "games": 1160,
+        "wins": 880,
+        "draws": 70,
+        "losses": 210,
+        "points": 2710,
+        "gf": 9832,
+        "ga": 5777,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 13,
+        "delta_gd": 93
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        2,
+        4,
+        4
+      ],
+      {
+        "games": 144,
+        "wins": 80,
+        "draws": 12,
+        "losses": 52,
+        "points": 252,
+        "gf": 1044,
+        "ga": 876,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -104,
+        "delta_gd": -407
+      }
+    ],
+    [
+      [
+        "contain",
+        9,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 1108,
+        "wins": 804,
+        "draws": 78,
+        "losses": 226,
+        "points": 2490,
+        "gf": 8853,
+        "ga": 5323,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -86,
+        "delta_gd": -221
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        5,
+        2,
+        4
+      ],
+      {
+        "games": 376,
+        "wins": 295,
+        "draws": 18,
+        "losses": 63,
+        "points": 903,
+        "gf": 3179,
+        "ga": 1832,
+        "strikes": 90,
+        "forfeits": 8,
+        "rival_forfeits": 0,
+        "delta_points": 55,
+        "delta_gd": 71
+      }
+    ],
+    [
+      [
+        "trap",
+        12,
+        2,
+        4,
+        4
+      ],
+      {
+        "games": 3448,
+        "wins": 2729,
+        "draws": 187,
+        "losses": 532,
+        "points": 8374,
+        "gf": 30190,
+        "ga": 16872,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 48,
+        "delta_gd": 240
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 232,
+        "wins": 152,
+        "draws": 15,
+        "losses": 65,
+        "points": 471,
+        "gf": 1808,
+        "ga": 1332,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -61,
+        "delta_gd": -322
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        5,
+        0,
+        2
+      ],
+      {
+        "games": 700,
+        "wins": 526,
+        "draws": 36,
+        "losses": 138,
+        "points": 1614,
+        "gf": 5750,
+        "ga": 3433,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -40,
+        "delta_gd": -211
+      }
+    ],
+    [
+      [
+        "screen",
+        6,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 792,
+        "wins": 574,
+        "draws": 48,
+        "losses": 170,
+        "points": 1770,
+        "gf": 6635,
+        "ga": 4153,
+        "strikes": 65,
+        "forfeits": 5,
+        "rival_forfeits": 0,
+        "delta_points": -71,
+        "delta_gd": -129
+      }
+    ],
+    [
+      [
+        "trap",
+        12,
+        2,
+        2,
+        3
+      ],
+      {
+        "games": 504,
+        "wins": 371,
+        "draws": 33,
+        "losses": 100,
+        "points": 1146,
+        "gf": 4202,
+        "ga": 2511,
+        "strikes": 96,
+        "forfeits": 8,
+        "rival_forfeits": 0,
+        "delta_points": -5,
+        "delta_gd": 54
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        2,
+        2,
+        4
+      ],
+      {
+        "games": 180,
+        "wins": 134,
+        "draws": 14,
+        "losses": 32,
+        "points": 416,
+        "gf": 1453,
+        "ga": 932,
+        "strikes": 60,
+        "forfeits": 4,
+        "rival_forfeits": 0,
+        "delta_points": 32,
+        "delta_gd": 13
+      }
+    ],
+    [
+      [
+        "contain",
+        6,
+        5,
+        0,
+        2
+      ],
+      {
+        "games": 496,
+        "wins": 372,
+        "draws": 30,
+        "losses": 94,
+        "points": 1146,
+        "gf": 4208,
+        "ga": 2455,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -48,
+        "delta_gd": -44
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 336,
+        "wins": 256,
+        "draws": 21,
+        "losses": 59,
+        "points": 789,
+        "gf": 2924,
+        "ga": 1668,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -2,
+        "delta_gd": 11
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        2,
+        2,
+        3
+      ],
+      {
+        "games": 428,
+        "wins": 327,
+        "draws": 20,
+        "losses": 81,
+        "points": 1001,
+        "gf": 3717,
+        "ga": 2141,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 5,
+        "delta_gd": 16
+      }
+    ],
+    [
+      [
+        "contain",
+        9,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 856,
+        "wins": 546,
+        "draws": 48,
+        "losses": 262,
+        "points": 1686,
+        "gf": 6570,
+        "ga": 4647,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -268,
+        "delta_gd": -917
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 108,
+        "wins": 52,
+        "draws": 8,
+        "losses": 48,
+        "points": 164,
+        "gf": 762,
+        "ga": 704,
+        "strikes": 2,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -112,
+        "delta_gd": -395
+      }
+    ],
+    [
+      [
+        "mark",
+        9,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 700,
+        "wins": 464,
+        "draws": 50,
+        "losses": 186,
+        "points": 1442,
+        "gf": 5503,
+        "ga": 3919,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -236,
+        "delta_gd": -962
+      }
+    ],
+    [
+      [
+        "screen",
+        9,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 1772,
+        "wins": 1350,
+        "draws": 99,
+        "losses": 323,
+        "points": 4149,
+        "gf": 14984,
+        "ga": 8533,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -61,
+        "delta_gd": 143
+      }
+    ],
+    [
+      [
+        "contain",
+        9,
+        5,
+        0,
+        2
+      ],
+      {
+        "games": 740,
+        "wins": 530,
+        "draws": 46,
+        "losses": 164,
+        "points": 1636,
+        "gf": 5916,
+        "ga": 3603,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -129,
+        "delta_gd": -490
+      }
+    ],
+    [
+      [
+        "screen",
+        12,
+        5,
+        0,
+        2
+      ],
+      {
+        "games": 1180,
+        "wins": 835,
+        "draws": 74,
+        "losses": 271,
+        "points": 2579,
+        "gf": 9319,
+        "ga": 5948,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -213,
+        "delta_gd": -855
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        3,
+        4,
+        2
+      ],
+      {
+        "games": 420,
+        "wins": 288,
+        "draws": 28,
+        "losses": 104,
+        "points": 892,
+        "gf": 3348,
+        "ga": 2260,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -76,
+        "delta_gd": -436
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        3,
+        4,
+        3
+      ],
+      {
+        "games": 1316,
+        "wins": 984,
+        "draws": 66,
+        "losses": 266,
+        "points": 3018,
+        "gf": 11195,
+        "ga": 6778,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 26,
+        "delta_gd": 136
+      }
+    ],
+    [
+      [
+        "contain",
+        6,
+        2,
+        2,
+        2
+      ],
+      {
+        "games": 1524,
+        "wins": 1173,
+        "draws": 81,
+        "losses": 270,
+        "points": 3600,
+        "gf": 12925,
+        "ga": 7796,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -25,
+        "delta_gd": -340
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        5,
+        2,
+        4
+      ],
+      {
+        "games": 308,
+        "wins": 235,
+        "draws": 12,
+        "losses": 61,
+        "points": 717,
+        "gf": 2603,
+        "ga": 1484,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -14,
+        "delta_gd": 40
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        3,
+        2,
+        4
+      ],
+      {
+        "games": 112,
+        "wins": 85,
+        "draws": 8,
+        "losses": 19,
+        "points": 263,
+        "gf": 951,
+        "ga": 588,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -9,
+        "delta_gd": -32
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 228,
+        "wins": 122,
+        "draws": 13,
+        "losses": 93,
+        "points": 379,
+        "gf": 1619,
+        "ga": 1442,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -153,
+        "delta_gd": -589
+      }
+    ],
+    [
+      [
+        "contain",
+        6,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 9924,
+        "wins": 7528,
+        "draws": 526,
+        "losses": 1870,
+        "points": 23110,
+        "gf": 83880,
+        "ga": 49878,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 126,
+        "delta_gd": 270
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        2,
+        4,
+        4
+      ],
+      {
+        "games": 224,
+        "wins": 142,
+        "draws": 19,
+        "losses": 63,
+        "points": 445,
+        "gf": 1776,
+        "ga": 1248,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -93,
+        "delta_gd": -313
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        5,
+        2,
+        3
+      ],
+      {
+        "games": 5192,
+        "wins": 3963,
+        "draws": 286,
+        "losses": 943,
+        "points": 12175,
+        "gf": 44290,
+        "ga": 25990,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 133,
+        "delta_gd": 632
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        3,
+        4,
+        3
+      ],
+      {
+        "games": 296,
+        "wins": 206,
+        "draws": 17,
+        "losses": 73,
+        "points": 635,
+        "gf": 2359,
+        "ga": 1592,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -36,
+        "delta_gd": -147
+      }
+    ],
+    [
+      [
+        "trap",
+        9,
+        2,
+        4,
+        3
+      ],
+      {
+        "games": 768,
+        "wins": 589,
+        "draws": 46,
+        "losses": 133,
+        "points": 1813,
+        "gf": 6531,
+        "ga": 3831,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -6,
+        "delta_gd": 6
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 1328,
+        "wins": 1009,
+        "draws": 76,
+        "losses": 243,
+        "points": 3103,
+        "gf": 11081,
+        "ga": 6310,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 15,
+        "delta_gd": 218
+      }
+    ],
+    [
+      [
+        "screen",
+        9,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 1100,
+        "wins": 752,
+        "draws": 72,
+        "losses": 276,
+        "points": 2328,
+        "gf": 8859,
+        "ga": 6110,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -222,
+        "delta_gd": -938
+      }
+    ],
+    [
+      [
+        "mark",
+        9,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 752,
+        "wins": 520,
+        "draws": 52,
+        "losses": 180,
+        "points": 1612,
+        "gf": 5957,
+        "ga": 3932,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -136,
+        "delta_gd": -586
+      }
+    ],
+    [
+      [
+        "trap",
+        9,
+        2,
+        2,
+        4
+      ],
+      {
+        "games": 7844,
+        "wins": 5871,
+        "draws": 476,
+        "losses": 1497,
+        "points": 18089,
+        "gf": 66320,
+        "ga": 39848,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 122,
+        "delta_gd": 206
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        5,
+        4,
+        3
+      ],
+      {
+        "games": 620,
+        "wins": 471,
+        "draws": 40,
+        "losses": 109,
+        "points": 1453,
+        "gf": 5141,
+        "ga": 2995,
+        "strikes": 2,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -24,
+        "delta_gd": -66
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        5,
+        4,
+        2
+      ],
+      {
+        "games": 1092,
+        "wins": 835,
+        "draws": 65,
+        "losses": 192,
+        "points": 2570,
+        "gf": 9031,
+        "ga": 5111,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 13,
+        "delta_gd": -115
+      }
+    ],
+    [
+      [
+        "trap",
+        6,
+        2,
+        4,
+        4
+      ],
+      {
+        "games": 6932,
+        "wins": 5243,
+        "draws": 397,
+        "losses": 1292,
+        "points": 16126,
+        "gf": 59010,
+        "ga": 35230,
+        "strikes": 1,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 110,
+        "delta_gd": 114
+      }
+    ],
+    [
+      [
+        "mark",
+        6,
+        3,
+        2,
+        2
+      ],
+      {
+        "games": 456,
+        "wins": 350,
+        "draws": 27,
+        "losses": 79,
+        "points": 1077,
+        "gf": 3889,
+        "ga": 2349,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 5,
+        "delta_gd": -41
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        5,
+        4,
+        3
+      ],
+      {
+        "games": 2284,
+        "wins": 1751,
+        "draws": 139,
+        "losses": 394,
+        "points": 5392,
+        "gf": 19478,
+        "ga": 11386,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 39,
+        "delta_gd": 188
+      }
+    ],
+    [
+      [
+        "trap",
+        9,
+        2,
+        2,
+        3
+      ],
+      {
+        "games": 476,
+        "wins": 375,
+        "draws": 27,
+        "losses": 74,
+        "points": 1152,
+        "gf": 4144,
+        "ga": 2265,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 3,
+        "delta_gd": -4
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        2,
+        4,
+        3
+      ],
+      {
+        "games": 452,
+        "wins": 339,
+        "draws": 29,
+        "losses": 84,
+        "points": 1046,
+        "gf": 3864,
+        "ga": 2305,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -15,
+        "delta_gd": -90
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 344,
+        "wins": 227,
+        "draws": 26,
+        "losses": 91,
+        "points": 707,
+        "gf": 2770,
+        "ga": 1861,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -113,
+        "delta_gd": -409
+      }
+    ],
+    [
+      [
+        "screen",
+        6,
+        3,
+        4,
+        2
+      ],
+      {
+        "games": 1296,
+        "wins": 989,
+        "draws": 82,
+        "losses": 225,
+        "points": 3049,
+        "gf": 11046,
+        "ga": 6602,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -37,
+        "delta_gd": -188
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        3,
+        2,
+        4
+      ],
+      {
+        "games": 140,
+        "wins": 96,
+        "draws": 9,
+        "losses": 35,
+        "points": 297,
+        "gf": 1130,
+        "ga": 738,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -15,
+        "delta_gd": -46
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        3,
+        2,
+        2
+      ],
+      {
+        "games": 276,
+        "wins": 163,
+        "draws": 19,
+        "losses": 94,
+        "points": 508,
+        "gf": 1976,
+        "ga": 1557,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -129,
+        "delta_gd": -523
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        2,
+        0,
+        4
+      ],
+      {
+        "games": 92,
+        "wins": 46,
+        "draws": 9,
+        "losses": 37,
+        "points": 147,
+        "gf": 648,
+        "ga": 596,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -72,
+        "delta_gd": -267
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        2,
+        0,
+        3
+      ],
+      {
+        "games": 108,
+        "wins": 57,
+        "draws": 8,
+        "losses": 43,
+        "points": 179,
+        "gf": 808,
+        "ga": 693,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -62,
+        "delta_gd": -250
+      }
+    ],
+    [
+      [
+        "mark",
+        6,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 1576,
+        "wins": 1164,
+        "draws": 87,
+        "losses": 325,
+        "points": 3579,
+        "gf": 13154,
+        "ga": 8010,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -14,
+        "delta_gd": -175
+      }
+    ],
+    [
+      [
+        "screen",
+        9,
+        5,
+        4,
+        2
+      ],
+      {
+        "games": 860,
+        "wins": 645,
+        "draws": 56,
+        "losses": 159,
+        "points": 1991,
+        "gf": 7102,
+        "ga": 4202,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -27,
+        "delta_gd": -48
+      }
+    ],
+    [
+      [
+        "trap",
+        6,
+        2,
+        2,
+        3
+      ],
+      {
+        "games": 2860,
+        "wins": 2175,
+        "draws": 141,
+        "losses": 544,
+        "points": 6666,
+        "gf": 24340,
+        "ga": 14418,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 38,
+        "delta_gd": 23
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 296,
+        "wins": 155,
+        "draws": 28,
+        "losses": 113,
+        "points": 493,
+        "gf": 2128,
+        "ga": 1804,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -178,
+        "delta_gd": -674
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        5,
+        0,
+        2
+      ],
+      {
+        "games": 556,
+        "wins": 398,
+        "draws": 33,
+        "losses": 125,
+        "points": 1227,
+        "gf": 4367,
+        "ga": 2715,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -53,
+        "delta_gd": -220
+      }
+    ],
+    [
+      [
+        "trap",
+        6,
+        2,
+        2,
+        4
+      ],
+      {
+        "games": 6604,
+        "wins": 4981,
+        "draws": 394,
+        "losses": 1229,
+        "points": 15337,
+        "gf": 55938,
+        "ga": 33499,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 163,
+        "delta_gd": 426
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        5,
+        2,
+        4
+      ],
+      {
+        "games": 260,
+        "wins": 172,
+        "draws": 13,
+        "losses": 75,
+        "points": 529,
+        "gf": 1995,
+        "ga": 1273,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -61,
+        "delta_gd": -172
+      }
+    ],
+    [
+      [
+        "screen",
+        9,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 468,
+        "wins": 304,
+        "draws": 25,
+        "losses": 139,
+        "points": 937,
+        "gf": 3656,
+        "ga": 2749,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -160,
+        "delta_gd": -771
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        3,
+        0,
+        3
+      ],
+      {
+        "games": 276,
+        "wins": 198,
+        "draws": 23,
+        "losses": 55,
+        "points": 617,
+        "gf": 2295,
+        "ga": 1451,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -27,
+        "delta_gd": -173
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        3,
+        4,
+        4
+      ],
+      {
+        "games": 212,
+        "wins": 115,
+        "draws": 15,
+        "losses": 82,
+        "points": 360,
+        "gf": 1502,
+        "ga": 1256,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -121,
+        "delta_gd": -471
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        2,
+        4,
+        3
+      ],
+      {
+        "games": 348,
+        "wins": 179,
+        "draws": 30,
+        "losses": 139,
+        "points": 567,
+        "gf": 2452,
+        "ga": 2229,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -244,
+        "delta_gd": -1094
+      }
+    ],
+    [
+      [
+        "screen",
+        9,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 440,
+        "wins": 272,
+        "draws": 36,
+        "losses": 132,
+        "points": 852,
+        "gf": 3462,
+        "ga": 2593,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -186,
+        "delta_gd": -701
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        3,
+        2,
+        4
+      ],
+      {
+        "games": 280,
+        "wins": 152,
+        "draws": 24,
+        "losses": 104,
+        "points": 480,
+        "gf": 1968,
+        "ga": 1649,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -162,
+        "delta_gd": -654
+      }
+    ],
+    [
+      [
+        "screen",
+        6,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 1000,
+        "wins": 754,
+        "draws": 49,
+        "losses": 197,
+        "points": 2311,
+        "gf": 8490,
+        "ga": 5114,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -27,
+        "delta_gd": -137
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 616,
+        "wins": 469,
+        "draws": 45,
+        "losses": 102,
+        "points": 1452,
+        "gf": 5286,
+        "ga": 3083,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -14,
+        "delta_gd": -73
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        3,
+        0,
+        4
+      ],
+      {
+        "games": 272,
+        "wins": 188,
+        "draws": 21,
+        "losses": 63,
+        "points": 585,
+        "gf": 2168,
+        "ga": 1494,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -83,
+        "delta_gd": -315
+      }
+    ],
+    [
+      [
+        "contain",
+        9,
+        3,
+        4,
+        2
+      ],
+      {
+        "games": 696,
+        "wins": 438,
+        "draws": 49,
+        "losses": 209,
+        "points": 1363,
+        "gf": 5293,
+        "ga": 3947,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -255,
+        "delta_gd": -1107
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        3,
+        2,
+        3
+      ],
+      {
+        "games": 316,
+        "wins": 214,
+        "draws": 25,
+        "losses": 77,
+        "points": 667,
+        "gf": 2535,
+        "ga": 1745,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -85,
+        "delta_gd": -407
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        5,
+        4,
+        4
+      ],
+      {
+        "games": 364,
+        "wins": 279,
+        "draws": 22,
+        "losses": 63,
+        "points": 859,
+        "gf": 3107,
+        "ga": 1836,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -3,
+        "delta_gd": -38
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        2,
+        2,
+        3
+      ],
+      {
+        "games": 260,
+        "wins": 174,
+        "draws": 18,
+        "losses": 68,
+        "points": 540,
+        "gf": 2091,
+        "ga": 1466,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -73,
+        "delta_gd": -270
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        2,
+        0,
+        3
+      ],
+      {
+        "games": 352,
+        "wins": 262,
+        "draws": 16,
+        "losses": 74,
+        "points": 802,
+        "gf": 3056,
+        "ga": 1791,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -28,
+        "delta_gd": -70
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 252,
+        "wins": 197,
+        "draws": 12,
+        "losses": 43,
+        "points": 603,
+        "gf": 2190,
+        "ga": 1257,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -5,
+        "delta_gd": 19
+      }
+    ],
+    [
+      [
+        "contain",
+        6,
+        2,
+        4,
+        2
+      ],
+      {
+        "games": 836,
+        "wins": 625,
+        "draws": 38,
+        "losses": 173,
+        "points": 1913,
+        "gf": 7142,
+        "ga": 4282,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -31,
+        "delta_gd": -44
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        5,
+        4,
+        4
+      ],
+      {
+        "games": 304,
+        "wins": 221,
+        "draws": 20,
+        "losses": 63,
+        "points": 683,
+        "gf": 2501,
+        "ga": 1520,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -27,
+        "delta_gd": -162
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        5,
+        0,
+        3
+      ],
+      {
+        "games": 256,
+        "wins": 179,
+        "draws": 20,
+        "losses": 57,
+        "points": 557,
+        "gf": 2127,
+        "ga": 1293,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -61,
+        "delta_gd": -31
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        2,
+        0,
+        3
+      ],
+      {
+        "games": 156,
+        "wins": 104,
+        "draws": 8,
+        "losses": 44,
+        "points": 320,
+        "gf": 1209,
+        "ga": 874,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -69,
+        "delta_gd": -314
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        3,
+        0,
+        4
+      ],
+      {
+        "games": 1436,
+        "wins": 1061,
+        "draws": 94,
+        "losses": 281,
+        "points": 3277,
+        "gf": 12045,
+        "ga": 7369,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 30,
+        "delta_gd": -18
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        3,
+        2,
+        2
+      ],
+      {
+        "games": 228,
+        "wins": 150,
+        "draws": 12,
+        "losses": 66,
+        "points": 462,
+        "gf": 1794,
+        "ga": 1287,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -50,
+        "delta_gd": -209
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        5,
+        2,
+        3
+      ],
+      {
+        "games": 380,
+        "wins": 284,
+        "draws": 23,
+        "losses": 73,
+        "points": 875,
+        "gf": 3148,
+        "ga": 1859,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -4,
+        "delta_gd": 4
+      }
+    ],
+    [
+      [
+        "adaptive",
+        12,
+        2,
+        2,
+        3
+      ],
+      {
+        "games": 208,
+        "wins": 112,
+        "draws": 14,
+        "losses": 82,
+        "points": 350,
+        "gf": 1475,
+        "ga": 1263,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -148,
+        "delta_gd": -544
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        3,
+        0,
+        3
+      ],
+      {
+        "games": 536,
+        "wins": 401,
+        "draws": 21,
+        "losses": 114,
+        "points": 1224,
+        "gf": 4579,
+        "ga": 2750,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -1,
+        "delta_gd": -58
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 164,
+        "wins": 111,
+        "draws": 11,
+        "losses": 42,
+        "points": 344,
+        "gf": 1305,
+        "ga": 893,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -36,
+        "delta_gd": -179
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        2,
+        0,
+        4
+      ],
+      {
+        "games": 408,
+        "wins": 299,
+        "draws": 33,
+        "losses": 76,
+        "points": 930,
+        "gf": 3527,
+        "ga": 2102,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -12,
+        "delta_gd": 52
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        2,
+        4,
+        3
+      ],
+      {
+        "games": 120,
+        "wins": 71,
+        "draws": 14,
+        "losses": 35,
+        "points": 227,
+        "gf": 962,
+        "ga": 703,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -56,
+        "delta_gd": -157
+      }
+    ],
+    [
+      [
+        "adaptive",
+        9,
+        3,
+        4,
+        4
+      ],
+      {
+        "games": 168,
+        "wins": 110,
+        "draws": 11,
+        "losses": 47,
+        "points": 341,
+        "gf": 1337,
+        "ga": 967,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -49,
+        "delta_gd": -255
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        3,
+        2,
+        3
+      ],
+      {
+        "games": 264,
+        "wins": 188,
+        "draws": 21,
+        "losses": 55,
+        "points": 585,
+        "gf": 2245,
+        "ga": 1368,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -15,
+        "delta_gd": 12
+      }
+    ]
+  ],
+  "snapshots": [
+    [
+      "adaptive",
+      6,
+      5,
+      0,
+      2
+    ],
+    [
+      "mark",
+      6,
+      5,
+      0,
+      2
+    ],
+    [
+      "adaptive",
+      6,
+      5,
+      2,
+      3
+    ],
+    [
+      "adaptive",
+      6,
+      3,
+      4,
+      3
+    ],
+    [
+      "trap",
+      6,
+      2,
+      0,
+      4
+    ],
+    [
+      "mark",
+      6,
+      5,
+      4,
+      2
+    ]
+  ],
+  "search_done": true
+}

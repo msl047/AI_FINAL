@@ -1,0 +1,128 @@
+[
+  {
+    "genes": [
+      "trap",
+      12,
+      2,
+      2,
+      4
+    ],
+    "games": 4,
+    "wins": 3,
+    "draws": 0,
+    "losses": 1,
+    "points": 9,
+    "gf": 10,
+    "ga": 4,
+    "strikes": 0,
+    "forfeits": 0,
+    "rival_forfeits": 0,
+    "delta_points": 0,
+    "delta_gd": 0
+  },
+  {
+    "genes": [
+      "screen",
+      6,
+      3,
+      0,
+      2
+    ],
+    "games": 4,
+    "wins": 3,
+    "draws": 0,
+    "losses": 1,
+    "points": 9,
+    "gf": 10,
+    "ga": 4,
+    "strikes": 0,
+    "forfeits": 0,
+    "rival_forfeits": 0,
+    "delta_points": 0,
+    "delta_gd": 0
+  },
+  {
+    "genes": [
+      "mark",
+      6,
+      2,
+      0,
+      2
+    ],
+    "games": 4,
+    "wins": 3,
+    "draws": 0,
+    "losses": 1,
+    "points": 9,
+    "gf": 11,
+    "ga": 5,
+    "strikes": 0,
+    "forfeits": 0,
+    "rival_forfeits": 0,
+    "delta_points": 0,
+    "delta_gd": 0
+  },
+  {
+    "genes": [
+      "adaptive",
+      6,
+      5,
+      2,
+      2
+    ],
+    "games": 4,
+    "wins": 3,
+    "draws": 0,
+    "losses": 1,
+    "points": 9,
+    "gf": 10,
+    "ga": 4,
+    "strikes": 0,
+    "forfeits": 0,
+    "rival_forfeits": 0,
+    "delta_points": 0,
+    "delta_gd": 0
+  },
+  {
+    "genes": [
+      "rest",
+      6,
+      2,
+      0,
+      3
+    ],
+    "games": 4,
+    "wins": 2,
+    "draws": 0,
+    "losses": 2,
+    "points": 6,
+    "gf": 9,
+    "ga": 6,
+    "strikes": 0,
+    "forfeits": 0,
+    "rival_forfeits": 0,
+    "delta_points": -3,
+    "delta_gd": -3
+  },
+  {
+    "genes": [
+      "contain",
+      12,
+      2,
+      0,
+      2
+    ],
+    "games": 4,
+    "wins": 1,
+    "draws": 0,
+    "losses": 3,
+    "points": 3,
+    "gf": 3,
+    "ga": 8,
+    "strikes": 0,
+    "forfeits": 0,
+    "rival_forfeits": 0,
+    "delta_points": -6,
+    "delta_gd": -11
+  }
+]

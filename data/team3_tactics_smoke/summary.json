@@ -1,0 +1,154 @@
+{
+  "config": {
+    "hours": 8,
+    "seed": 462381,
+    "smoke": true,
+    "self_play": true
+  },
+  "hours": 0.003155555555551675,
+  "rounds": 1,
+  "screened": 6,
+  "focus": [
+    "open_cover"
+  ],
+  "finalist": {
+    "genes": [
+      "trap",
+      12,
+      2,
+      2,
+      4
+    ],
+    "settings": {
+      "mode": "trap",
+      "activate_x": 12,
+      "cover_depth": 2,
+      "last_defender_bias": 2,
+      "pressure_radius": 4
+    }
+  },
+  "recommended": false,
+  "scripted_sweep": null,
+  "hard_gains": {
+    "two_field_box": 0,
+    "two_field_fine": 0
+  },
+  "blocks": [
+    {
+      "team3": {
+        "games": 4,
+        "wins": 1,
+        "draws": 1,
+        "losses": 2,
+        "points": 4,
+        "gf": 4,
+        "ga": 5,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0
+      },
+      "challenger": {
+        "games": 4,
+        "wins": 1,
+        "draws": 1,
+        "losses": 2,
+        "points": 4,
+        "gf": 4,
+        "ga": 5,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 0,
+        "delta_gd": 0
+      },
+      "opponents": {
+        "two_field_box": {
+          "games": 2,
+          "wins": 0,
+          "draws": 1,
+          "losses": 1,
+          "points": 1,
+          "gf": 1,
+          "ga": 2,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 0,
+          "delta_gd": 0
+        },
+        "two_field_fine": {
+          "games": 2,
+          "wins": 1,
+          "draws": 0,
+          "losses": 1,
+          "points": 3,
+          "gf": 3,
+          "ga": 3,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 0,
+          "delta_gd": 0
+        }
+      }
+    },
+    {
+      "team3": {
+        "games": 4,
+        "wins": 3,
+        "draws": 1,
+        "losses": 0,
+        "points": 10,
+        "gf": 9,
+        "ga": 1,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0
+      },
+      "challenger": {
+        "games": 4,
+        "wins": 3,
+        "draws": 1,
+        "losses": 0,
+        "points": 10,
+        "gf": 9,
+        "ga": 1,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 0,
+        "delta_gd": 0
+      },
+      "opponents": {
+        "two_field_box": {
+          "games": 2,
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "points": 6,
+          "gf": 5,
+          "ga": 0,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 0,
+          "delta_gd": 0
+        },
+        "two_field_fine": {
+          "games": 2,
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "points": 4,
+          "gf": 4,
+          "ga": 1,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 0,
+          "delta_gd": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,999 @@
+{
+  "flags_in_losses": {
+    "open_cover": 213,
+    "outlet": 131,
+    "other": 19,
+    "counter": 7
+  },
+  "rivals": {
+    "two_field_box": {
+      "results": {
+        "games": 48,
+        "wins": 43,
+        "draws": 3,
+        "losses": 2,
+        "points": 132,
+        "gf": 525,
+        "ga": 280,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0
+      },
+      "loss_flags": {
+        "open_cover": 16,
+        "outlet": 11,
+        "other": 1
+      }
+    },
+    "two_field_fine": {
+      "results": {
+        "games": 48,
+        "wins": 38,
+        "draws": 4,
+        "losses": 6,
+        "points": 118,
+        "gf": 475,
+        "ga": 293,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0
+      },
+      "loss_flags": {
+        "open_cover": 56,
+        "outlet": 35,
+        "counter": 1
+      }
+    },
+    "territory": {
+      "results": {
+        "games": 48,
+        "wins": 45,
+        "draws": 1,
+        "losses": 2,
+        "points": 136,
+        "gf": 375,
+        "ga": 143,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0
+      },
+      "loss_flags": {
+        "open_cover": 8,
+        "other": 1
+      }
+    },
+    "p05414": {
+      "results": {
+        "games": 48,
+        "wins": 45,
+        "draws": 2,
+        "losses": 1,
+        "points": 137,
+        "gf": 411,
+        "ga": 136,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0
+      },
+      "loss_flags": {
+        "open_cover": 5,
+        "other": 2
+      }
+    },
+    "teams.team3": {
+      "results": {
+        "games": 48,
+        "wins": 22,
+        "draws": 4,
+        "losses": 22,
+        "points": 70,
+        "gf": 300,
+        "ga": 300,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0
+      },
+      "loss_flags": {
+        "outlet": 85,
+        "open_cover": 128,
+        "other": 15,
+        "counter": 6
+      }
+    }
+  },
+  "examples": [
+    {
+      "opponent": "two_field_fine",
+      "seed": 40462491,
+      "side": "blue",
+      "gf": 4,
+      "ga": 13,
+      "concessions": [
+        {
+          "turn": 45,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 100,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 126,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 177,
+          "flags": [
+            "counter",
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 197,
+          "flags": [
+            "outlet"
+          ]
+        },
+        {
+          "turn": 227,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 248,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 308,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 406,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 440,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 538,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 567,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 591,
+          "flags": [
+            "open_cover"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "two_field_fine",
+      "seed": 40462503,
+      "side": "blue",
+      "gf": 6,
+      "ga": 11,
+      "concessions": [
+        {
+          "turn": 14,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 41,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 93,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 135,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 213,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 252,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 359,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 378,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 483,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 513,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 534,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "teams.team3",
+      "seed": 40462786,
+      "side": "blue",
+      "gf": 2,
+      "ga": 11,
+      "concessions": [
+        {
+          "turn": 38,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 135,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 154,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 193,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 259,
+          "flags": [
+            "counter",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 342,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 366,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 396,
+          "flags": [
+            "outlet"
+          ]
+        },
+        {
+          "turn": 429,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 470,
+          "flags": [
+            "outlet"
+          ]
+        },
+        {
+          "turn": 523,
+          "flags": [
+            "open_cover"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "two_field_box",
+      "seed": 40462403,
+      "side": "blue",
+      "gf": 7,
+      "ga": 10,
+      "concessions": [
+        {
+          "turn": 22,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 67,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 97,
+          "flags": [
+            "other"
+          ]
+        },
+        {
+          "turn": 127,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 314,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 402,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 453,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 490,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 520,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 559,
+          "flags": [
+            "open_cover"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "two_field_fine",
+      "seed": 40462486,
+      "side": "blue",
+      "gf": 9,
+      "ga": 10,
+      "concessions": [
+        {
+          "turn": 79,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 141,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 162,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 193,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 225,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 300,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 361,
+          "flags": [
+            "outlet"
+          ]
+        },
+        {
+          "turn": 382,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 410,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 556,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "two_field_fine",
+      "seed": 40462491,
+      "side": "red",
+      "gf": 9,
+      "ga": 10,
+      "concessions": [
+        {
+          "turn": 29,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 102,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 121,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 139,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 192,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 263,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 290,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 330,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 417,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 499,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "teams.team3",
+      "seed": 40462793,
+      "side": "red",
+      "gf": 7,
+      "ga": 10,
+      "concessions": [
+        {
+          "turn": 204,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 266,
+          "flags": [
+            "other"
+          ]
+        },
+        {
+          "turn": 363,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 397,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 421,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 463,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 487,
+          "flags": [
+            "other"
+          ]
+        },
+        {
+          "turn": 513,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 542,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 567,
+          "flags": [
+            "counter"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "teams.team3",
+      "seed": 40462797,
+      "side": "blue",
+      "gf": 5,
+      "ga": 10,
+      "concessions": [
+        {
+          "turn": 24,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 49,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 135,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 202,
+          "flags": [
+            "outlet"
+          ]
+        },
+        {
+          "turn": 265,
+          "flags": [
+            "outlet"
+          ]
+        },
+        {
+          "turn": 318,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 354,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 476,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 505,
+          "flags": [
+            "other"
+          ]
+        },
+        {
+          "turn": 582,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "two_field_fine",
+      "seed": 40462500,
+      "side": "red",
+      "gf": 7,
+      "ga": 9,
+      "concessions": [
+        {
+          "turn": 27,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 83,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 138,
+          "flags": [
+            "outlet"
+          ]
+        },
+        {
+          "turn": 194,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 284,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 315,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 466,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 503,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 600,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "teams.team3",
+      "seed": 40462785,
+      "side": "red",
+      "gf": 3,
+      "ga": 9,
+      "concessions": [
+        {
+          "turn": 16,
+          "flags": [
+            "other"
+          ]
+        },
+        {
+          "turn": 64,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 100,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 146,
+          "flags": [
+            "outlet"
+          ]
+        },
+        {
+          "turn": 395,
+          "flags": [
+            "other"
+          ]
+        },
+        {
+          "turn": 426,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 516,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 560,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 592,
+          "flags": [
+            "open_cover"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "teams.team3",
+      "seed": 40462796,
+      "side": "blue",
+      "gf": 4,
+      "ga": 9,
+      "concessions": [
+        {
+          "turn": 79,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 172,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 226,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 305,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 359,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 414,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 456,
+          "flags": [
+            "outlet"
+          ]
+        },
+        {
+          "turn": 481,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 508,
+          "flags": [
+            "outlet"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "teams.team3",
+      "seed": 40462798,
+      "side": "blue",
+      "gf": 8,
+      "ga": 9,
+      "concessions": [
+        {
+          "turn": 55,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 121,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 210,
+          "flags": [
+            "other"
+          ]
+        },
+        {
+          "turn": 230,
+          "flags": [
+            "other"
+          ]
+        },
+        {
+          "turn": 274,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 328,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 352,
+          "flags": [
+            "outlet"
+          ]
+        },
+        {
+          "turn": 491,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 556,
+          "flags": [
+            "outlet"
+          ]
+        }
+      ]
+    }
+  ]
+}

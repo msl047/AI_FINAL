@@ -1,0 +1,325 @@
+{
+  "config": {
+    "hours": 8.0,
+    "seed": 462381,
+    "smoke": false,
+    "self_play": true
+  },
+  "hours": 7.75453555555555,
+  "rounds": 1145,
+  "screened": 36330,
+  "focus": [
+    "open_cover"
+  ],
+  "finalist": {
+    "genes": [
+      "adaptive",
+      6,
+      5,
+      2,
+      3
+    ],
+    "settings": {
+      "mode": "adaptive",
+      "activate_x": 6,
+      "cover_depth": 5,
+      "last_defender_bias": 2,
+      "pressure_radius": 3
+    }
+  },
+  "recommended": false,
+  "scripted_sweep": true,
+  "hard_gains": {
+    "two_field_box": -30,
+    "two_field_fine": 7,
+    "territory": 0,
+    "p05414": 6,
+    "teams.team3": -1
+  },
+  "blocks": [
+    {
+      "team3": {
+        "games": 384,
+        "wins": 336,
+        "draws": 18,
+        "losses": 30,
+        "points": 1026,
+        "gf": 4025,
+        "ga": 1342,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0
+      },
+      "challenger": {
+        "games": 384,
+        "wins": 337,
+        "draws": 9,
+        "losses": 38,
+        "points": 1020,
+        "gf": 4016,
+        "ga": 1289,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -6,
+        "delta_gd": 44
+      },
+      "opponents": {
+        "two_field_box": {
+          "games": 48,
+          "wins": 38,
+          "draws": 2,
+          "losses": 8,
+          "points": 116,
+          "gf": 469,
+          "ga": 269,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": -12,
+          "delta_gd": -2
+        },
+        "two_field_fine": {
+          "games": 48,
+          "wins": 42,
+          "draws": 2,
+          "losses": 4,
+          "points": 128,
+          "gf": 513,
+          "ga": 274,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 4,
+          "delta_gd": 29
+        },
+        "territory": {
+          "games": 48,
+          "wins": 47,
+          "draws": 0,
+          "losses": 1,
+          "points": 141,
+          "gf": 390,
+          "ga": 137,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 0,
+          "delta_gd": -17
+        },
+        "p05414": {
+          "games": 48,
+          "wins": 47,
+          "draws": 0,
+          "losses": 1,
+          "points": 141,
+          "gf": 418,
+          "ga": 136,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 5,
+          "delta_gd": -3
+        },
+        "teams.team3": {
+          "games": 48,
+          "wins": 19,
+          "draws": 5,
+          "losses": 24,
+          "points": 62,
+          "gf": 321,
+          "ga": 311,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": -3,
+          "delta_gd": 10
+        },
+        "baselines.learned": {
+          "games": 48,
+          "wins": 48,
+          "draws": 0,
+          "losses": 0,
+          "points": 144,
+          "gf": 589,
+          "ga": 29,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 0,
+          "delta_gd": 2
+        },
+        "baselines.scripted_box": {
+          "games": 48,
+          "wins": 48,
+          "draws": 0,
+          "losses": 0,
+          "points": 144,
+          "gf": 652,
+          "ga": 91,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 0,
+          "delta_gd": 1
+        },
+        "baselines.scripted": {
+          "games": 48,
+          "wins": 48,
+          "draws": 0,
+          "losses": 0,
+          "points": 144,
+          "gf": 664,
+          "ga": 42,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 0,
+          "delta_gd": 24
+        }
+      }
+    },
+    {
+      "team3": {
+        "games": 384,
+        "wins": 337,
+        "draws": 15,
+        "losses": 32,
+        "points": 1026,
+        "gf": 4045,
+        "ga": 1330,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0
+      },
+      "challenger": {
+        "games": 384,
+        "wins": 337,
+        "draws": 7,
+        "losses": 40,
+        "points": 1018,
+        "gf": 4037,
+        "ga": 1364,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -8,
+        "delta_gd": -42
+      },
+      "opponents": {
+        "two_field_box": {
+          "games": 48,
+          "wins": 38,
+          "draws": 3,
+          "losses": 7,
+          "points": 117,
+          "gf": 512,
+          "ga": 288,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": -18,
+          "delta_gd": -54
+        },
+        "two_field_fine": {
+          "games": 48,
+          "wins": 40,
+          "draws": 2,
+          "losses": 6,
+          "points": 122,
+          "gf": 517,
+          "ga": 307,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 3,
+          "delta_gd": 26
+        },
+        "territory": {
+          "games": 48,
+          "wins": 47,
+          "draws": 0,
+          "losses": 1,
+          "points": 141,
+          "gf": 420,
+          "ga": 128,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 0,
+          "delta_gd": 10
+        },
+        "p05414": {
+          "games": 48,
+          "wins": 45,
+          "draws": 0,
+          "losses": 3,
+          "points": 135,
+          "gf": 373,
+          "ga": 139,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 1,
+          "delta_gd": -7
+        },
+        "teams.team3": {
+          "games": 48,
+          "wins": 23,
+          "draws": 2,
+          "losses": 23,
+          "points": 71,
+          "gf": 336,
+          "ga": 309,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 2,
+          "delta_gd": 27
+        },
+        "baselines.learned": {
+          "games": 48,
+          "wins": 48,
+          "draws": 0,
+          "losses": 0,
+          "points": 144,
+          "gf": 586,
+          "ga": 16,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 4,
+          "delta_gd": -22
+        },
+        "baselines.scripted_box": {
+          "games": 48,
+          "wins": 48,
+          "draws": 0,
+          "losses": 0,
+          "points": 144,
+          "gf": 661,
+          "ga": 114,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 0,
+          "delta_gd": 2
+        },
+        "baselines.scripted": {
+          "games": 48,
+          "wins": 48,
+          "draws": 0,
+          "losses": 0,
+          "points": 144,
+          "gf": 632,
+          "ga": 63,
+          "strikes": 0,
+          "forfeits": 0,
+          "rival_forfeits": 0,
+          "delta_points": 0,
+          "delta_gd": -24
+        }
+      }
+    }
+  ]
+}

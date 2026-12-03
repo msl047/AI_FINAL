@@ -1,0 +1,58 @@
+{
+  "team3": {
+    "games": 4,
+    "wins": 3,
+    "draws": 1,
+    "losses": 0,
+    "points": 10,
+    "gf": 9,
+    "ga": 1,
+    "strikes": 0,
+    "forfeits": 0,
+    "rival_forfeits": 0
+  },
+  "challenger": {
+    "games": 4,
+    "wins": 3,
+    "draws": 1,
+    "losses": 0,
+    "points": 10,
+    "gf": 9,
+    "ga": 1,
+    "strikes": 0,
+    "forfeits": 0,
+    "rival_forfeits": 0,
+    "delta_points": 0,
+    "delta_gd": 0
+  },
+  "opponents": {
+    "two_field_box": {
+      "games": 2,
+      "wins": 2,
+      "draws": 0,
+      "losses": 0,
+      "points": 6,
+      "gf": 5,
+      "ga": 0,
+      "strikes": 0,
+      "forfeits": 0,
+      "rival_forfeits": 0,
+      "delta_points": 0,
+      "delta_gd": 0
+    },
+    "two_field_fine": {
+      "games": 2,
+      "wins": 1,
+      "draws": 1,
+      "losses": 0,
+      "points": 4,
+      "gf": 4,
+      "ga": 1,
+      "strikes": 0,
+      "forfeits": 0,
+      "rival_forfeits": 0,
+      "delta_points": 0,
+      "delta_gd": 0
+    }
+  }
+}

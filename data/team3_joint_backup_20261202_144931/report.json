@@ -1,0 +1,124 @@
+{
+  "recommendation": "Promote joint controller",
+  "smoke_test": false,
+  "margins": {
+    "joint": 0.06,
+    "single": 0.06
+  },
+  "blocks": [
+    {
+      "team3": {
+        "w": 166,
+        "d": 5,
+        "l": 21,
+        "points": 503,
+        "gf": 1894,
+        "ga": 629,
+        "strikes": 0,
+        "forfeits": 0,
+        "max_ms": 13.5,
+        "double_override_ticks": 0
+      },
+      "joint": {
+        "w": 173,
+        "d": 5,
+        "l": 14,
+        "points": 524,
+        "gf": 1976,
+        "ga": 526,
+        "strikes": 0,
+        "forfeits": 0,
+        "max_ms": 10.3,
+        "double_override_ticks": 2424
+      },
+      "single": {
+        "w": 170,
+        "d": 5,
+        "l": 17,
+        "points": 515,
+        "gf": 2077,
+        "ga": 595,
+        "strikes": 0,
+        "forfeits": 0,
+        "max_ms": 8.9,
+        "double_override_ticks": 0
+      }
+    },
+    {
+      "team3": {
+        "w": 160,
+        "d": 8,
+        "l": 24,
+        "points": 488,
+        "gf": 1860,
+        "ga": 644,
+        "strikes": 0,
+        "forfeits": 0,
+        "max_ms": 8.1,
+        "double_override_ticks": 0
+      },
+      "joint": {
+        "w": 174,
+        "d": 6,
+        "l": 12,
+        "points": 528,
+        "gf": 1924,
+        "ga": 528,
+        "strikes": 0,
+        "forfeits": 0,
+        "max_ms": 10.0,
+        "double_override_ticks": 2217
+      },
+      "single": {
+        "w": 167,
+        "d": 7,
+        "l": 18,
+        "points": 508,
+        "gf": 2027,
+        "ga": 657,
+        "strikes": 0,
+        "forfeits": 0,
+        "max_ms": 8.4,
+        "double_override_ticks": 0
+      }
+    }
+  ],
+  "scripted": {
+    "team3": {
+      "w": 48,
+      "d": 0,
+      "l": 0,
+      "points": 144,
+      "gf": 638,
+      "ga": 68,
+      "strikes": 0,
+      "forfeits": 0,
+      "max_ms": 7.1,
+      "double_override_ticks": 0
+    },
+    "joint": {
+      "w": 48,
+      "d": 0,
+      "l": 0,
+      "points": 144,
+      "gf": 632,
+      "ga": 65,
+      "strikes": 0,
+      "forfeits": 0,
+      "max_ms": 10.3,
+      "double_override_ticks": 208
+    },
+    "single": {
+      "w": 48,
+      "d": 0,
+      "l": 0,
+      "points": 144,
+      "gf": 657,
+      "ga": 69,
+      "strikes": 0,
+      "forfeits": 0,
+      "max_ms": 7.7,
+      "double_override_ticks": 0
+    }
+  }
+}

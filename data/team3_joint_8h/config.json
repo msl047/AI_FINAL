@@ -1,0 +1,22 @@
+{
+  "smoke_test": false,
+  "train": [
+    "teams.team3",
+    "baselines.learned",
+    "p05414",
+    "territory",
+    "baselines.scripted",
+    "baselines.scripted_box",
+    "escape"
+  ],
+  "test": [
+    "teams.team3",
+    "baselines.learned",
+    "p05414",
+    "territory",
+    "baselines.scripted",
+    "baselines.scripted_box",
+    "escape",
+    "teams.team2_chip"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "config": {
+    "hours": 8,
+    "seed": 462381,
+    "smoke": true,
+    "self_play": true
+  },
+  "round": 1,
+  "seconds": 11.25,
+  "screened": 6,
+  "archive": [
+    [
+      [
+        "screen",
+        6,
+        3,
+        0,
+        2
+      ],
+      {
+        "games": 4,
+        "wins": 0,
+        "draws": 0,
+        "losses": 4,
+        "points": 0,
+        "gf": 2,
+        "ga": 8,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -3,
+        "delta_gd": -4
+      }
+    ],
+    [
+      [
+        "mark",
+        6,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 4,
+        "wins": 0,
+        "draws": 0,
+        "losses": 4,
+        "points": 0,
+        "gf": 2,
+        "ga": 8,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -3,
+        "delta_gd": -4
+      }
+    ],
+    [
+      [
+        "contain",
+        12,
+        2,
+        0,
+        2
+      ],
+      {
+        "games": 4,
+        "wins": 1,
+        "draws": 0,
+        "losses": 3,
+        "points": 3,
+        "gf": 1,
+        "ga": 6,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 0,
+        "delta_gd": -3
+      }
+    ],
+    [
+      [
+        "trap",
+        12,
+        2,
+        2,
+        4
+      ],
+      {
+        "games": 4,
+        "wins": 1,
+        "draws": 0,
+        "losses": 3,
+        "points": 3,
+        "gf": 4,
+        "ga": 6,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 0,
+        "delta_gd": 0
+      }
+    ],
+    [
+      [
+        "adaptive",
+        6,
+        5,
+        2,
+        2
+      ],
+      {
+        "games": 4,
+        "wins": 0,
+        "draws": 0,
+        "losses": 4,
+        "points": 0,
+        "gf": 2,
+        "ga": 7,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": -3,
+        "delta_gd": -3
+      }
+    ],
+    [
+      [
+        "rest",
+        6,
+        2,
+        0,
+        3
+      ],
+      {
+        "games": 4,
+        "wins": 1,
+        "draws": 0,
+        "losses": 3,
+        "points": 3,
+        "gf": 4,
+        "ga": 6,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0,
+        "delta_points": 0,
+        "delta_gd": 0
+      }
+    ]
+  ],
+  "snapshots": [
+    [
+      "trap",
+      12,
+      2,
+      2,
+      4
+    ]
+  ],
+  "search_done": true
+}

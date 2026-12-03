@@ -1,0 +1,124 @@
+{
+  "recommendation": "Keep Team 3",
+  "smoke_test": true,
+  "margins": {
+    "joint": 0.24,
+    "single": 0.24
+  },
+  "blocks": [
+    {
+      "team3": {
+        "w": 3,
+        "d": 0,
+        "l": 1,
+        "points": 9,
+        "gf": 4,
+        "ga": 1,
+        "strikes": 0,
+        "forfeits": 0,
+        "max_ms": 2.3,
+        "double_override_ticks": 0
+      },
+      "joint": {
+        "w": 3,
+        "d": 0,
+        "l": 1,
+        "points": 9,
+        "gf": 5,
+        "ga": 1,
+        "strikes": 0,
+        "forfeits": 0,
+        "max_ms": 2.7,
+        "double_override_ticks": 10
+      },
+      "single": {
+        "w": 3,
+        "d": 1,
+        "l": 0,
+        "points": 10,
+        "gf": 4,
+        "ga": 0,
+        "strikes": 0,
+        "forfeits": 0,
+        "max_ms": 2.3,
+        "double_override_ticks": 0
+      }
+    },
+    {
+      "team3": {
+        "w": 1,
+        "d": 3,
+        "l": 0,
+        "points": 6,
+        "gf": 1,
+        "ga": 0,
+        "strikes": 0,
+        "forfeits": 0,
+        "max_ms": 3.1,
+        "double_override_ticks": 0
+      },
+      "joint": {
+        "w": 1,
+        "d": 2,
+        "l": 1,
+        "points": 5,
+        "gf": 1,
+        "ga": 1,
+        "strikes": 0,
+        "forfeits": 0,
+        "max_ms": 2.7,
+        "double_override_ticks": 10
+      },
+      "single": {
+        "w": 1,
+        "d": 3,
+        "l": 0,
+        "points": 6,
+        "gf": 1,
+        "ga": 0,
+        "strikes": 0,
+        "forfeits": 0,
+        "max_ms": 2.7,
+        "double_override_ticks": 0
+      }
+    }
+  ],
+  "scripted": {
+    "team3": {
+      "w": 3,
+      "d": 1,
+      "l": 0,
+      "points": 10,
+      "gf": 3,
+      "ga": 0,
+      "strikes": 0,
+      "forfeits": 0,
+      "max_ms": 2.0,
+      "double_override_ticks": 0
+    },
+    "joint": {
+      "w": 3,
+      "d": 1,
+      "l": 0,
+      "points": 10,
+      "gf": 4,
+      "ga": 0,
+      "strikes": 0,
+      "forfeits": 0,
+      "max_ms": 2.5,
+      "double_override_ticks": 2
+    },
+    "single": {
+      "w": 3,
+      "d": 1,
+      "l": 0,
+      "points": 10,
+      "gf": 3,
+      "ga": 0,
+      "strikes": 0,
+      "forfeits": 0,
+      "max_ms": 2.3,
+      "double_override_ticks": 0
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "flags_in_losses": {
+    "open_cover": 6,
+    "outlet": 5
+  },
+  "rivals": {
+    "two_field_box": {
+      "results": {
+        "games": 4,
+        "wins": 3,
+        "draws": 1,
+        "losses": 0,
+        "points": 10,
+        "gf": 5,
+        "ga": 1,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0
+      },
+      "loss_flags": {}
+    },
+    "two_field_fine": {
+      "results": {
+        "games": 4,
+        "wins": 0,
+        "draws": 1,
+        "losses": 3,
+        "points": 1,
+        "gf": 3,
+        "ga": 8,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_forfeits": 0
+      },
+      "loss_flags": {
+        "open_cover": 6,
+        "outlet": 5
+      }
+    }
+  },
+  "examples": [
+    {
+      "opponent": "two_field_fine",
+      "seed": 40462482,
+      "side": "red",
+      "gf": 0,
+      "ga": 3,
+      "concessions": [
+        {
+          "turn": 29,
+          "flags": [
+            "outlet"
+          ]
+        },
+        {
+          "turn": 46,
+          "flags": [
+            "open_cover"
+          ]
+        },
+        {
+          "turn": 64,
+          "flags": [
+            "open_cover"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "two_field_fine",
+      "seed": 40462481,
+      "side": "blue",
+      "gf": 1,
+      "ga": 2,
+      "concessions": [
+        {
+          "turn": 24,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 68,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        }
+      ]
+    },
+    {
+      "opponent": "two_field_fine",
+      "seed": 40462482,
+      "side": "blue",
+      "gf": 1,
+      "ga": 2,
+      "concessions": [
+        {
+          "turn": 25,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        },
+        {
+          "turn": 46,
+          "flags": [
+            "open_cover",
+            "outlet"
+          ]
+        }
+      ]
+    }
+  ]
+}

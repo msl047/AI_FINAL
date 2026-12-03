@@ -1,0 +1,16 @@
+{
+  "genes": [
+    "adaptive",
+    6,
+    5,
+    2,
+    3
+  ],
+  "settings": {
+    "mode": "adaptive",
+    "activate_x": 6,
+    "cover_depth": 5,
+    "last_defender_bias": 2,
+    "pressure_radius": 3
+  }
+}

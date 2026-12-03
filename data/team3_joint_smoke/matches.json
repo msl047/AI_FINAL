@@ -1,0 +1,826 @@
+{
+  "calibration": [
+    {
+      "mode": "joint",
+      "margin": 0.06,
+      "rival": "baselines.scripted",
+      "seed": 20000,
+      "swap": false,
+      "gf": 1,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.7,
+      "choices": [
+        3,
+        12,
+        5
+      ]
+    },
+    {
+      "mode": "joint",
+      "margin": 0.06,
+      "rival": "baselines.scripted",
+      "seed": 20000,
+      "swap": true,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 1.7,
+      "choices": [
+        0,
+        11,
+        9
+      ]
+    },
+    {
+      "mode": "joint",
+      "margin": 0.06,
+      "rival": "baselines.learned",
+      "seed": 20000,
+      "swap": false,
+      "gf": 0,
+      "ga": 2,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.5,
+      "choices": [
+        0,
+        1,
+        19
+      ]
+    },
+    {
+      "mode": "joint",
+      "margin": 0.06,
+      "rival": "baselines.learned",
+      "seed": 20000,
+      "swap": true,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 1.9,
+      "choices": [
+        0,
+        4,
+        16
+      ]
+    },
+    {
+      "mode": "joint",
+      "margin": 0.12,
+      "rival": "baselines.scripted",
+      "seed": 20000,
+      "swap": false,
+      "gf": 1,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.4,
+      "choices": [
+        4,
+        4,
+        12
+      ]
+    },
+    {
+      "mode": "joint",
+      "margin": 0.12,
+      "rival": "baselines.scripted",
+      "seed": 20000,
+      "swap": true,
+      "gf": 0,
+      "ga": 1,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.3,
+      "choices": [
+        4,
+        5,
+        11
+      ]
+    },
+    {
+      "mode": "joint",
+      "margin": 0.12,
+      "rival": "baselines.learned",
+      "seed": 20000,
+      "swap": false,
+      "gf": 0,
+      "ga": 2,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.5,
+      "choices": [
+        0,
+        1,
+        19
+      ]
+    },
+    {
+      "mode": "joint",
+      "margin": 0.12,
+      "rival": "baselines.learned",
+      "seed": 20000,
+      "swap": true,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 1.5,
+      "choices": [
+        1,
+        5,
+        14
+      ]
+    },
+    {
+      "mode": "joint",
+      "margin": 0.24,
+      "rival": "baselines.scripted",
+      "seed": 20000,
+      "swap": false,
+      "gf": 1,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.5,
+      "choices": [
+        19,
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "joint",
+      "margin": 0.24,
+      "rival": "baselines.scripted",
+      "seed": 20000,
+      "swap": true,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.0,
+      "choices": [
+        17,
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "joint",
+      "margin": 0.24,
+      "rival": "baselines.learned",
+      "seed": 20000,
+      "swap": false,
+      "gf": 1,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.7,
+      "choices": [
+        14,
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "joint",
+      "margin": 0.24,
+      "rival": "baselines.learned",
+      "seed": 20000,
+      "swap": true,
+      "gf": 1,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 4.7,
+      "choices": [
+        16,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "single",
+      "margin": 0.06,
+      "rival": "baselines.scripted",
+      "seed": 20000,
+      "swap": false,
+      "gf": 1,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 1.9,
+      "choices": [
+        2,
+        18,
+        0
+      ]
+    },
+    {
+      "mode": "single",
+      "margin": 0.06,
+      "rival": "baselines.scripted",
+      "seed": 20000,
+      "swap": true,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.1,
+      "choices": [
+        2,
+        18,
+        0
+      ]
+    },
+    {
+      "mode": "single",
+      "margin": 0.06,
+      "rival": "baselines.learned",
+      "seed": 20000,
+      "swap": false,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.7,
+      "choices": [
+        0,
+        20,
+        0
+      ]
+    },
+    {
+      "mode": "single",
+      "margin": 0.06,
+      "rival": "baselines.learned",
+      "seed": 20000,
+      "swap": true,
+      "gf": 1,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 3.6,
+      "choices": [
+        0,
+        20,
+        0
+      ]
+    },
+    {
+      "mode": "single",
+      "margin": 0.12,
+      "rival": "baselines.scripted",
+      "seed": 20000,
+      "swap": false,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.3,
+      "choices": [
+        13,
+        7,
+        0
+      ]
+    },
+    {
+      "mode": "single",
+      "margin": 0.12,
+      "rival": "baselines.scripted",
+      "seed": 20000,
+      "swap": true,
+      "gf": 0,
+      "ga": 1,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 3.6,
+      "choices": [
+        4,
+        16,
+        0
+      ]
+    },
+    {
+      "mode": "single",
+      "margin": 0.12,
+      "rival": "baselines.learned",
+      "seed": 20000,
+      "swap": false,
+      "gf": 0,
+      "ga": 1,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 6.3,
+      "choices": [
+        7,
+        13,
+        0
+      ]
+    },
+    {
+      "mode": "single",
+      "margin": 0.12,
+      "rival": "baselines.learned",
+      "seed": 20000,
+      "swap": true,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.5,
+      "choices": [
+        6,
+        14,
+        0
+      ]
+    },
+    {
+      "mode": "single",
+      "margin": 0.24,
+      "rival": "baselines.scripted",
+      "seed": 20000,
+      "swap": false,
+      "gf": 1,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.7,
+      "choices": [
+        20,
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "single",
+      "margin": 0.24,
+      "rival": "baselines.scripted",
+      "seed": 20000,
+      "swap": true,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.2,
+      "choices": [
+        17,
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "single",
+      "margin": 0.24,
+      "rival": "baselines.learned",
+      "seed": 20000,
+      "swap": false,
+      "gf": 2,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 3.0,
+      "choices": [
+        20,
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "single",
+      "margin": 0.24,
+      "rival": "baselines.learned",
+      "seed": 20000,
+      "swap": true,
+      "gf": 1,
+      "ga": 0,
+      "strikes": 0,
+      "forfeit": false,
+      "max_ms": 2.1,
+      "choices": [
+        19,
+        1,
+        0
+      ]
+    }
+  ],
+  "holdouts": [
+    [
+      {
+        "mode": "team3",
+        "margin": 0.0,
+        "rival": "baselines.scripted",
+        "seed": 31000,
+        "swap": false,
+        "gf": 1,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 1.9,
+        "choices": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "team3",
+        "margin": 0.0,
+        "rival": "baselines.scripted",
+        "seed": 31000,
+        "swap": true,
+        "gf": 1,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 1.9,
+        "choices": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "team3",
+        "margin": 0.0,
+        "rival": "baselines.learned",
+        "seed": 31000,
+        "swap": false,
+        "gf": 2,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.3,
+        "choices": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "team3",
+        "margin": 0.0,
+        "rival": "baselines.learned",
+        "seed": 31000,
+        "swap": true,
+        "gf": 0,
+        "ga": 1,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 1.9,
+        "choices": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "joint",
+        "margin": 0.24,
+        "rival": "baselines.scripted",
+        "seed": 31000,
+        "swap": false,
+        "gf": 2,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 1.4,
+        "choices": [
+          14,
+          4,
+          2
+        ]
+      },
+      {
+        "mode": "joint",
+        "margin": 0.24,
+        "rival": "baselines.scripted",
+        "seed": 31000,
+        "swap": true,
+        "gf": 1,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.5,
+        "choices": [
+          20,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "joint",
+        "margin": 0.24,
+        "rival": "baselines.learned",
+        "seed": 31000,
+        "swap": false,
+        "gf": 2,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.7,
+        "choices": [
+          18,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "joint",
+        "margin": 0.24,
+        "rival": "baselines.learned",
+        "seed": 31000,
+        "swap": true,
+        "gf": 0,
+        "ga": 1,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.1,
+        "choices": [
+          10,
+          4,
+          6
+        ]
+      },
+      {
+        "mode": "single",
+        "margin": 0.24,
+        "rival": "baselines.scripted",
+        "seed": 31000,
+        "swap": false,
+        "gf": 1,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.3,
+        "choices": [
+          20,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "single",
+        "margin": 0.24,
+        "rival": "baselines.scripted",
+        "seed": 31000,
+        "swap": true,
+        "gf": 1,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.2,
+        "choices": [
+          20,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "single",
+        "margin": 0.24,
+        "rival": "baselines.learned",
+        "seed": 31000,
+        "swap": false,
+        "gf": 2,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.3,
+        "choices": [
+          20,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "single",
+        "margin": 0.24,
+        "rival": "baselines.learned",
+        "seed": 31000,
+        "swap": true,
+        "gf": 0,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 0.7,
+        "choices": [
+          13,
+          7,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "mode": "team3",
+        "margin": 0.0,
+        "rival": "baselines.scripted",
+        "seed": 41000,
+        "swap": false,
+        "gf": 1,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 1.7,
+        "choices": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "team3",
+        "margin": 0.0,
+        "rival": "baselines.scripted",
+        "seed": 41000,
+        "swap": true,
+        "gf": 0,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.0,
+        "choices": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "team3",
+        "margin": 0.0,
+        "rival": "baselines.learned",
+        "seed": 41000,
+        "swap": false,
+        "gf": 0,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.1,
+        "choices": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "team3",
+        "margin": 0.0,
+        "rival": "baselines.learned",
+        "seed": 41000,
+        "swap": true,
+        "gf": 0,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 3.1,
+        "choices": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "joint",
+        "margin": 0.24,
+        "rival": "baselines.scripted",
+        "seed": 41000,
+        "swap": false,
+        "gf": 1,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 1.9,
+        "choices": [
+          20,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "joint",
+        "margin": 0.24,
+        "rival": "baselines.scripted",
+        "seed": 41000,
+        "swap": true,
+        "gf": 0,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 1.5,
+        "choices": [
+          19,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "joint",
+        "margin": 0.24,
+        "rival": "baselines.learned",
+        "seed": 41000,
+        "swap": false,
+        "gf": 0,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.0,
+        "choices": [
+          15,
+          0,
+          5
+        ]
+      },
+      {
+        "mode": "joint",
+        "margin": 0.24,
+        "rival": "baselines.learned",
+        "seed": 41000,
+        "swap": true,
+        "gf": 0,
+        "ga": 1,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.7,
+        "choices": [
+          15,
+          0,
+          5
+        ]
+      },
+      {
+        "mode": "single",
+        "margin": 0.24,
+        "rival": "baselines.scripted",
+        "seed": 41000,
+        "swap": false,
+        "gf": 1,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.3,
+        "choices": [
+          20,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "single",
+        "margin": 0.24,
+        "rival": "baselines.scripted",
+        "seed": 41000,
+        "swap": true,
+        "gf": 0,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 1.2,
+        "choices": [
+          19,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "single",
+        "margin": 0.24,
+        "rival": "baselines.learned",
+        "seed": 41000,
+        "swap": false,
+        "gf": 0,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.7,
+        "choices": [
+          20,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "single",
+        "margin": 0.24,
+        "rival": "baselines.learned",
+        "seed": 41000,
+        "swap": true,
+        "gf": 0,
+        "ga": 0,
+        "strikes": 0,
+        "forfeit": false,
+        "max_ms": 2.4,
+        "choices": [
+          18,
+          2,
+          0
+        ]
+      }
+    ]
+  ]
+}
