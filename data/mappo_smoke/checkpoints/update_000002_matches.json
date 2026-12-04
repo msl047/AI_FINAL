@@ -1,0 +1,54 @@
+[
+  {
+    "rival": "baselines.scripted",
+    "seed": 21031,
+    "swap": false,
+    "gf": 2,
+    "ga": 0,
+    "strikes": 0,
+    "rival_strikes": 0,
+    "forfeit": null,
+    "max_ms": 8.7,
+    "choices": 40,
+    "overrides": 0
+  },
+  {
+    "rival": "baselines.scripted",
+    "seed": 21031,
+    "swap": true,
+    "gf": 1,
+    "ga": 0,
+    "strikes": 0,
+    "rival_strikes": 0,
+    "forfeit": null,
+    "max_ms": 12.8,
+    "choices": 40,
+    "overrides": 0
+  },
+  {
+    "rival": "baselines.learned",
+    "seed": 21031,
+    "swap": false,
+    "gf": 2,
+    "ga": 0,
+    "strikes": 0,
+    "rival_strikes": 0,
+    "forfeit": null,
+    "max_ms": 5.9,
+    "choices": 40,
+    "overrides": 0
+  },
+  {
+    "rival": "baselines.learned",
+    "seed": 21031,
+    "swap": true,
+    "gf": 1,
+    "ga": 1,
+    "strikes": 0,
+    "rival_strikes": 0,
+    "forfeit": null,
+    "max_ms": 7.8,
+    "choices": 40,
+    "overrides": 0
+  }
+]

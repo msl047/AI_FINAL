@@ -1,0 +1,63 @@
+{
+  "best_update": 0,
+  "last_update": 2,
+  "recommendation": "Keep Team 3.1",
+  "holdouts": [
+    {
+      "team3_1": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 0,
+        "points": 8,
+        "ppg": 2.0,
+        "goal_diff": 4,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_strikes": 0,
+        "max_ms": 5.3,
+        "eval_override": 0.0
+      },
+      "mappo": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 0,
+        "points": 8,
+        "ppg": 2.0,
+        "goal_diff": 4,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_strikes": 0,
+        "max_ms": 8.8,
+        "eval_override": 0.0
+      }
+    },
+    {
+      "team3_1": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 0,
+        "points": 8,
+        "ppg": 2.0,
+        "goal_diff": 3,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_strikes": 0,
+        "max_ms": 9.2,
+        "eval_override": 0.0
+      },
+      "mappo": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 0,
+        "points": 8,
+        "ppg": 2.0,
+        "goal_diff": 3,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_strikes": 0,
+        "max_ms": 6.7,
+        "eval_override": 0.0
+      }
+    }
+  ]
+}

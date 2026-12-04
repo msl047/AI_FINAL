@@ -1,0 +1,767 @@
+{
+  "evaluation_seconds": 232.90292320001754,
+  "overall": {
+    "team4": {
+      "games": 896,
+      "wdl": [
+        852,
+        12,
+        32
+      ],
+      "points": 2568,
+      "ppg": 2.8660714285714284,
+      "goals_for_against": [
+        11507,
+        2199
+      ],
+      "strikes": 0,
+      "rival_strikes": 0,
+      "own_forfeits": 0,
+      "rival_forfeits": 0,
+      "decisions": 1075200,
+      "mean_act_ms": 0.6055083002232143,
+      "slowest_act_ms": 11.8
+    },
+    "team3_1": {
+      "games": 896,
+      "wdl": [
+        795,
+        23,
+        78
+      ],
+      "points": 2408,
+      "ppg": 2.6875,
+      "goals_for_against": [
+        9787,
+        2860
+      ],
+      "strikes": 0,
+      "rival_strikes": 0,
+      "own_forfeits": 0,
+      "rival_forfeits": 0,
+      "decisions": 1075200,
+      "mean_act_ms": 0.5029044845610119,
+      "slowest_act_ms": 14.0
+    }
+  },
+  "blocks": [
+    {
+      "team4": {
+        "games": 448,
+        "wdl": [
+          429,
+          5,
+          14
+        ],
+        "points": 1292,
+        "ppg": 2.8839285714285716,
+        "goals_for_against": [
+          5698,
+          1099
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 537600,
+        "mean_act_ms": 0.5938778253348215,
+        "slowest_act_ms": 10.2
+      },
+      "team3_1": {
+        "games": 448,
+        "wdl": [
+          394,
+          12,
+          42
+        ],
+        "points": 1194,
+        "ppg": 2.6651785714285716,
+        "goals_for_against": [
+          4942,
+          1410
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 537600,
+        "mean_act_ms": 0.49349035732886903,
+        "slowest_act_ms": 14.0
+      }
+    },
+    {
+      "team4": {
+        "games": 448,
+        "wdl": [
+          423,
+          7,
+          18
+        ],
+        "points": 1276,
+        "ppg": 2.8482142857142856,
+        "goals_for_against": [
+          5809,
+          1100
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 537600,
+        "mean_act_ms": 0.6171387751116072,
+        "slowest_act_ms": 11.8
+      },
+      "team3_1": {
+        "games": 448,
+        "wdl": [
+          401,
+          11,
+          36
+        ],
+        "points": 1214,
+        "ppg": 2.7098214285714284,
+        "goals_for_against": [
+          4845,
+          1450
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 537600,
+        "mean_act_ms": 0.5123186117931547,
+        "slowest_act_ms": 8.9
+      }
+    }
+  ],
+  "opponents": {
+    "baselines.random": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          62,
+          2,
+          0
+        ],
+        "points": 188,
+        "ppg": 2.9375,
+        "goals_for_against": [
+          1350,
+          0
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.6275678359375,
+        "slowest_act_ms": 11.8
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          61,
+          3,
+          0
+        ],
+        "points": 186,
+        "ppg": 2.90625,
+        "goals_for_against": [
+          1139,
+          0
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.5398764908854167,
+        "slowest_act_ms": 8.9
+      }
+    },
+    "baselines.scripted": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          937,
+          68
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.57021705078125,
+        "slowest_act_ms": 10.1
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          829,
+          82
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.46440839322916666,
+        "slowest_act_ms": 8.7
+      }
+    },
+    "baselines.scripted_box": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          956,
+          106
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.5404470598958333,
+        "slowest_act_ms": 11.0
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          852,
+          129
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.44224778125,
+        "slowest_act_ms": 8.0
+      }
+    },
+    "baselines.learned": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          1077,
+          10
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.6789582916666667,
+        "slowest_act_ms": 10.2
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          813,
+          23
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.58212346875,
+        "slowest_act_ms": 8.0
+      }
+    },
+    "teams.team1": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          955,
+          98
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.54548966796875,
+        "slowest_act_ms": 10.4
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          844,
+          123
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.4374247239583333,
+        "slowest_act_ms": 8.7
+      }
+    },
+    "teams.team2": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          955,
+          98
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.5648676171875,
+        "slowest_act_ms": 9.8
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          843,
+          123
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.46848293229166665,
+        "slowest_act_ms": 8.0
+      }
+    },
+    "teams.team2_chip": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          852,
+          154
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.5920043489583333,
+        "slowest_act_ms": 10.2
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          756,
+          222
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.48673219791666666,
+        "slowest_act_ms": 7.9
+      }
+    },
+    "teams.team3": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          53,
+          2,
+          9
+        ],
+        "points": 161,
+        "ppg": 2.515625,
+        "goals_for_against": [
+          511,
+          267
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.6137863763020833,
+        "slowest_act_ms": 9.6
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          43,
+          6,
+          15
+        ],
+        "points": 135,
+        "ppg": 2.109375,
+        "goals_for_against": [
+          474,
+          360
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.54087669921875,
+        "slowest_act_ms": 14.0
+      }
+    },
+    "teams.team3_1": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          56,
+          2,
+          6
+        ],
+        "points": 170,
+        "ppg": 2.65625,
+        "goals_for_against": [
+          484,
+          265
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.6533112005208334,
+        "slowest_act_ms": 10.1
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          31,
+          2,
+          31
+        ],
+        "points": 95,
+        "ppg": 1.484375,
+        "goals_for_against": [
+          390,
+          390
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.5592920338541667,
+        "slowest_act_ms": 8.3
+      }
+    },
+    "escape": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          50,
+          2,
+          12
+        ],
+        "points": 152,
+        "ppg": 2.375,
+        "goals_for_against": [
+          535,
+          276
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.6269766080729167,
+        "slowest_act_ms": 9.7
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          39,
+          4,
+          21
+        ],
+        "points": 121,
+        "ppg": 1.890625,
+        "goals_for_against": [
+          446,
+          376
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.541590671875,
+        "slowest_act_ms": 8.4
+      }
+    },
+    "p05414": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          64,
+          0,
+          0
+        ],
+        "points": 192,
+        "ppg": 3.0,
+        "goals_for_against": [
+          765,
+          122
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.6001500872395833,
+        "slowest_act_ms": 9.2
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          61,
+          3,
+          0
+        ],
+        "points": 186,
+        "ppg": 2.90625,
+        "goals_for_against": [
+          534,
+          170
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.4583233151041667,
+        "slowest_act_ms": 7.5
+      }
+    },
+    "territory": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          63,
+          1,
+          0
+        ],
+        "points": 190,
+        "ppg": 2.96875,
+        "goals_for_against": [
+          736,
+          123
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.6306588125,
+        "slowest_act_ms": 10.2
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          61,
+          2,
+          1
+        ],
+        "points": 185,
+        "ppg": 2.890625,
+        "goals_for_against": [
+          494,
+          158
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.47918032682291667,
+        "slowest_act_ms": 8.4
+      }
+    },
+    "two_field_box": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          61,
+          1,
+          2
+        ],
+        "points": 184,
+        "ppg": 2.875,
+        "goals_for_against": [
+          698,
+          301
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.6196175403645834,
+        "slowest_act_ms": 9.9
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          59,
+          2,
+          3
+        ],
+        "points": 179,
+        "ppg": 2.796875,
+        "goals_for_against": [
+          686,
+          350
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.532716375,
+        "slowest_act_ms": 8.0
+      }
+    },
+    "two_field_fine": {
+      "team4": {
+        "games": 64,
+        "wdl": [
+          59,
+          2,
+          3
+        ],
+        "points": 179,
+        "ppg": 2.796875,
+        "goals_for_against": [
+          696,
+          311
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.6130637057291667,
+        "slowest_act_ms": 9.7
+      },
+      "team3_1": {
+        "games": 64,
+        "wdl": [
+          56,
+          1,
+          7
+        ],
+        "points": 169,
+        "ppg": 2.640625,
+        "goals_for_against": [
+          687,
+          354
+        ],
+        "strikes": 0,
+        "rival_strikes": 0,
+        "own_forfeits": 0,
+        "rival_forfeits": 0,
+        "decisions": 76800,
+        "mean_act_ms": 0.5073873736979166,
+        "slowest_act_ms": 8.3
+      }
+    }
+  },
+  "paired": {
+    "improved_tied_worsened": [
+      88,
+      776,
+      32
+    ],
+    "delta_ppg": 0.17857142857142858,
+    "approx_seed_bootstrap_95pct": [
+      0.10825892857142858,
+      0.24665178571428573
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "hours": 8,
+  "smoke": true,
+  "seed": 31,
+  "train": [
+    "baselines.scripted",
+    "baselines.learned"
+  ],
+  "evaluation": [
+    "baselines.scripted",
+    "baselines.learned"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "hours": 12.0,
+  "smoke": false,
+  "seed": 31,
+  "train": [
+    "teams.team3_1",
+    "teams.team3",
+    "escape",
+    "territory",
+    "p05414",
+    "baselines.learned"
+  ],
+  "evaluation": [
+    "teams.team3_1",
+    "teams.team3",
+    "escape",
+    "territory",
+    "p05414",
+    "baselines.learned",
+    "baselines.scripted",
+    "baselines.scripted_box"
+  ]
+}

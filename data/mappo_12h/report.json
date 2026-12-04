@@ -1,0 +1,63 @@
+{
+  "best_update": 14988,
+  "last_update": 17459,
+  "recommendation": "Promote MAPPO",
+  "holdouts": [
+    {
+      "team3_1": {
+        "wins": 79,
+        "draws": 5,
+        "losses": 12,
+        "points": 242,
+        "ppg": 2.5208333333333335,
+        "goal_diff": 592,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_strikes": 0,
+        "max_ms": 4.5,
+        "eval_override": 0.0
+      },
+      "mappo": {
+        "wins": 87,
+        "draws": 2,
+        "losses": 7,
+        "points": 263,
+        "ppg": 2.7395833333333335,
+        "goal_diff": 856,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_strikes": 0,
+        "max_ms": 6.8,
+        "eval_override": 0.30716145833333336
+      }
+    },
+    {
+      "team3_1": {
+        "wins": 83,
+        "draws": 3,
+        "losses": 10,
+        "points": 252,
+        "ppg": 2.625,
+        "goal_diff": 640,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_strikes": 0,
+        "max_ms": 5.4,
+        "eval_override": 0.0
+      },
+      "mappo": {
+        "wins": 87,
+        "draws": 0,
+        "losses": 9,
+        "points": 261,
+        "ppg": 2.71875,
+        "goal_diff": 844,
+        "strikes": 0,
+        "forfeits": 0,
+        "rival_strikes": 0,
+        "max_ms": 5.6,
+        "eval_override": 0.3023958333333333
+      }
+    }
+  ]
+}

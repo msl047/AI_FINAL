@@ -1,0 +1,110 @@
+{
+  "team3_1": [
+    {
+      "rival": "baselines.scripted",
+      "seed": 41031,
+      "swap": false,
+      "gf": 1,
+      "ga": 0,
+      "strikes": 0,
+      "rival_strikes": 0,
+      "forfeit": null,
+      "max_ms": 2.2,
+      "choices": 0,
+      "overrides": 0
+    },
+    {
+      "rival": "baselines.scripted",
+      "seed": 41031,
+      "swap": true,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "rival_strikes": 0,
+      "forfeit": null,
+      "max_ms": 6.3,
+      "choices": 0,
+      "overrides": 0
+    },
+    {
+      "rival": "baselines.learned",
+      "seed": 41031,
+      "swap": false,
+      "gf": 2,
+      "ga": 0,
+      "strikes": 0,
+      "rival_strikes": 0,
+      "forfeit": null,
+      "max_ms": 5.4,
+      "choices": 0,
+      "overrides": 0
+    },
+    {
+      "rival": "baselines.learned",
+      "seed": 41031,
+      "swap": true,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "rival_strikes": 0,
+      "forfeit": null,
+      "max_ms": 9.2,
+      "choices": 0,
+      "overrides": 0
+    }
+  ],
+  "mappo": [
+    {
+      "rival": "baselines.scripted",
+      "seed": 41031,
+      "swap": false,
+      "gf": 1,
+      "ga": 0,
+      "strikes": 0,
+      "rival_strikes": 0,
+      "forfeit": null,
+      "max_ms": 2.7,
+      "choices": 40,
+      "overrides": 0
+    },
+    {
+      "rival": "baselines.scripted",
+      "seed": 41031,
+      "swap": true,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "rival_strikes": 0,
+      "forfeit": null,
+      "max_ms": 5.3,
+      "choices": 40,
+      "overrides": 0
+    },
+    {
+      "rival": "baselines.learned",
+      "seed": 41031,
+      "swap": false,
+      "gf": 2,
+      "ga": 0,
+      "strikes": 0,
+      "rival_strikes": 0,
+      "forfeit": null,
+      "max_ms": 6.5,
+      "choices": 40,
+      "overrides": 0
+    },
+    {
+      "rival": "baselines.learned",
+      "seed": 41031,
+      "swap": true,
+      "gf": 0,
+      "ga": 0,
+      "strikes": 0,
+      "rival_strikes": 0,
+      "forfeit": null,
+      "max_ms": 6.7,
+      "choices": 40,
+      "overrides": 0
+    }
+  ]
+}

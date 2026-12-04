@@ -1,0 +1,4 @@
+updates,turns,seconds,epsilon,train_override,entropy,wins,draws,losses,points,ppg,goal_diff,strikes,forfeits,rival_strikes,max_ms,eval_override
+0,0,0.0,0.0,0.0,0.0,3,1,0,10,2.5,5,0,0,0,2.7,0.0
+1,240,1.1710000000020955,0.3,0.69375,1.5448572696528249,3,1,0,10,2.5,5,0,0,0,9.2,0.0
+2,480,1.264999999999418,0.12142857142857141,0.63125,1.503603204278066,3,1,0,10,2.5,5,0,0,0,12.8,0.0
