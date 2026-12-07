@@ -1,4 +1,5 @@
 **Marcus Lapinski** RIT EEEE647
+GITHUB: https://github.com/msl047/AI_FINAL
 
 I used Python 3.12 with **PettingZoo**, which is all that is needed to run my team. Training uses **Torch** for MAPPO training and **matplotlib** to make trainign curve graphs. PPO training used **stable-baselines3** and Masked PPO used **sb3-contrib** which both pull in **Pytorch**.
 
